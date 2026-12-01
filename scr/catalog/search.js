@@ -206,7 +206,7 @@ document.addEventListener("DOMContentLoaded", async () => {
               "</em><b>↗</b></a>",
           )
           .join("") ||
-        '<p class="small-note">NO MATCHES IN CURRENT PUBLIC ARCHIVE.</p>';
+        '<p class="small-note">NO MATCHES IN THE PUBLIC ARCHIVE.</p>';
 
       if (count)
         count.textContent =
@@ -246,6 +246,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   } catch (error) {
     if (count) count.textContent = "SOURCE ERROR";
     results.innerHTML =
-      '<p class="small-note">SEARCH DATA COULD NOT BE READ.</p>';
+      '<p class="small-note">SEARCH DATA COULD NOT BE LOADED.</p>';
   }
 });
