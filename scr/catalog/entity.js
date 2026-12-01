@@ -177,7 +177,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             .map((a) => "<span>" + escapeHTML(a) + "</span>")
             .join("") +
           "</div>"
-        : '<p class="small-note">No alternate names recorded.</p>') +
+        : '<p class="small-note">No alternate names are recorded.</p>') +
       (observedRoles.length
         ? '<div class="entity-observed"><span>OBSERVED ROLES</span><p>' +
           escapeHTML(observedRoles.join(" · ")) +
@@ -196,11 +196,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       "</section>" +
       '<section class="entity-panel"><div class="panel-title">DOCUMENTED PROJECTS</div>' +
       (cards ||
-        '<p class="small-note">No public project relations recorded.</p>') +
+        '<p class="small-note">No public project links are recorded.</p>') +
       "</section>" +
       '<section class="entity-panel"><div class="panel-title">RELATED ENTITIES</div>' +
       (relatedEntities ||
-        '<p class="small-note">No related non-work entities recorded.</p>') +
+        '<p class="small-note">No related people, groups or places are recorded.</p>') +
       "</section>" +
       '<div class="entity-actions"><a class="text-link" href="network.html?focus=' +
       encodeURIComponent(id) +
