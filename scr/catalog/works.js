@@ -314,6 +314,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   } catch (error) {
     console.error(error);
     archiveTable.innerHTML =
-      '<p class="small-note" style="padding:1rem">WORK DATABASE COULD NOT BE READ.</p>';
+      '<p class="small-note" style="padding:1rem">WORK DATA COULD NOT BE LOADED.</p>';
   }
 });
