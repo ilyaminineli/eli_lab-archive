@@ -1,6 +1,7 @@
 # Theme: archive / systems
 
 ## Central projects
+
 - JIHANKI
 - eli_lab Multimedia Framework
 - eli_lab Pipeline Hub
@@ -11,6 +12,7 @@
 - WHO IS ELI?
 
 ## Shared logic
+
 1. Material is collected.
 2. Material is classified.
 3. Rules are applied.
@@ -18,4 +20,5 @@
 5. The transformed material becomes a new record.
 
 ## Important conceptual bridge
+
 WHO IS ELI? describes an archive that restores, classifies and reconstructs. JIHANKI treats the archive as a machine interface. The new eli_lab archive can inherit those methods without copying the individual visual identities of other systems.

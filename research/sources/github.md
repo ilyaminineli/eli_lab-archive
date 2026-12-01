@@ -7,6 +7,7 @@ The machine-readable inventory is `data/repositories.json`. Private client-site 
 ## Key clusters
 
 ### Sound / voice / generative
+
 - `sonicpi_eli_lab` — live-coded / generative music laboratory.
 - `Belial_8` — Max/MSP sound-art platform.
 - `text-to-ust` — procedural lyric-to-UST system.
@@ -14,6 +15,7 @@ The machine-readable inventory is `data/repositories.json`. Private client-site 
 - `eugene-utau`, `Iirai`, `akane_iirai`, `eli_lab-voicebox` — voicebank / voice workflow family.
 
 ### Visual / animation
+
 - `ewproject` — EWP production archive.
 - `Daly-Syndrome` — long-form animation archive.
 - `Antokolskyj` — historical animation collaboration.
@@ -23,6 +25,7 @@ The machine-readable inventory is `data/repositories.json`. Private client-site 
 - `eli_lab-blender-scripts` — Blender production tooling.
 
 ### Archive / interface / publishing
+
 - `jihanki-site` — Japanese vending-machine archive.
 - `parazit-web` — private client order / relational site system; excluded from the art-practice archive.
 - `who-is-eli` — archive/reconstruction film.
@@ -32,20 +35,25 @@ The machine-readable inventory is `data/repositories.json`. Private client-site 
 - `eli_lab_official`, `ELIASADAMS`, `Portfolio-site`, `tumblr-theme` — public identity/publishing layers.
 
 ### Games
+
 - `gonkiitochka`, `Assembly-Line-Challenge`, `sleepdom`, `metaliminal`, `outsider`.
 
 ### Exhibition / collaborator sites
+
 - `punk_exhibition` — Переизобретая панк project site.
 - `sashaeb` — collaborator/project trace.
 - `oleg_ustinov_official` — private client order / separate artist website; excluded from the art-practice archive.
 
 ### Utilities / internal systems
+
 - `eli_lab-mv`, `eli_lab-mv-titler`, `eli_lab-the-poster`, `eli_lab-the-formatter`, `eli_lab-the-previewer` — media / publishing workflow tools.
 - `eli_lab_organiser`, `eli_lab_comfy`, `word_doc_filler`, `template_repository` — internal infrastructure.
 - `JPTrainer` — Japanese-learning experiment.
 
 ## Canonical archive exclusions
+
 `payment-bot` is a client/service project and should remain outside the personal artwork count. Utility repositories are preserved as practice infrastructure but should not automatically become artwork records.
 
 ## Historical discrepancy
+
 The older ELIASADAMS profile README says 40 repositories (28 public / 12 private). The current GitHub account inventory returns 47 repositories (31 public / 16 private), so the current account listing is the discovery source and the README is historical context.

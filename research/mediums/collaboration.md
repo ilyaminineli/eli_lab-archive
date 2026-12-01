@@ -1,6 +1,7 @@
 # Collaboration network
 
 ## High-confidence
+
 - EWP Project — Ilya + Blikk/BVLKK + Spalah + Romaner + Marusia Izdebska + e/6.
 - Daly Syndrome — Ilya + Spalah + Romaner + e/6 in the current project archive.
 - Antokolskyj — Ilya + Anna Yuytova; GRIG Film / Grigoriy Ilugdin.
@@ -12,4 +13,5 @@
 - JIHANKI — Ilya + Julia Baranyuk / SAIKONEON context.
 
 ## Template contamination
+
 Several old collaborator pages and some animation/game pages repeat generic text. A repeated name or copied link is not enough evidence of a collaboration.

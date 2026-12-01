@@ -75,4 +75,3 @@ The work metadata layer is now in place: `data/works.json`, `data/relations.json
 - 156 staged work media folders / 0 selected display media files
 - 156 structured dossiers / 16 unique external links recovered from video descriptions
 - 47 GitHub repositories in the linked account inventory
-

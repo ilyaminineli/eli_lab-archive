@@ -1,79 +1,198 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="eli_lab complete archive of works.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="eli_lab complete archive of works." />
     <title>eli_lab — archive</title>
-    <link rel="stylesheet" href="../css/measures.css">
-    <link rel="stylesheet" href="../css/style_main.css">
-</head>
+    <link rel="stylesheet" href="../css/measures.css" />
+    <link rel="stylesheet" href="../css/style_main.css" />
+  </head>
 
-<body>
+  <body>
     <header class="site-header console-header u-container">
-        <div class="terminal-brand"><a class="wordmark" href="../index.html">eli_lab</a><span
-                class="terminal-sub">MULTIDISCIPLINARY ARCHIVE / SYSTEM 01</span></div>
-        <div class="terminal-status"><span class="status-led" aria-hidden="true"></span><span>ONLINE</span><span>/</span><span>ARCHIVE</span><span>/</span><span>2026</span></div>
-        <nav class="site-nav terminal-nav" aria-label="Primary navigation"><a href="../index.html"><span>01</span> INDEX</a><a class="is-active" href="archive.html"><span>02</span> WORKS</a><a href="network.html"><span>03</span> MAP</a><a href="documentation.html"><span>04</span> DOCS</a><a href="collaborations.html"><span>05</span> PEOPLE</a><a href="cv.html"><span>06</span> CV</a></nav>
-        <button class="nav-toggle" type="button" aria-expanded="false"
-            aria-controls="mobile-nav"><span></span><span></span><span class="sr-only">Menu</span></button>
+      <div class="terminal-brand">
+        <a class="wordmark" href="../index.html">eli_lab</a
+        ><span class="terminal-sub">MULTIDISCIPLINARY ARCHIVE / SYSTEM 01</span>
+      </div>
+      <div class="terminal-status">
+        <span class="status-led" aria-hidden="true"></span><span>ONLINE</span
+        ><span>/</span><span>ARCHIVE</span><span>/</span><span>2026</span>
+      </div>
+      <nav class="site-nav terminal-nav" aria-label="Primary navigation">
+        <a href="../index.html"><span>01</span> INDEX</a
+        ><a class="is-active" href="archive.html"><span>02</span> WORKS</a
+        ><a href="network.html"><span>03</span> MAP</a
+        ><a href="documentation.html"><span>04</span> DOCS</a
+        ><a href="collaborations.html"><span>05</span> PEOPLE</a
+        ><a href="cv.html"><span>06</span> CV</a>
+      </nav>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span><span></span><span class="sr-only">Menu</span>
+      </button>
     </header>
 
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"><a href="../index.html">01 / Index</a><a href="archive.html">02 / Works</a><a href="network.html">03 / Map</a><a href="documentation.html">04 / Docs</a><a href="collaborations.html">05 / People</a><a href="cv.html">06 / Cv</a></nav>
-
-
-
-
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="../index.html">01 / Index</a><a href="archive.html">02 / Works</a
+      ><a href="network.html">03 / Map</a
+      ><a href="documentation.html">04 / Docs</a
+      ><a href="collaborations.html">05 / People</a
+      ><a href="cv.html">06 / Cv</a>
+    </nav>
 
     <main>
-        <section class="page-intro u-container">
-            <div>
-                <p class="eyebrow">archive / index</p>
-                <h1>All works,<br><em>in one place.</em></h1>
-            </div>
-            <p class="page-lead">A searchable, expandable index for finished works, ongoing projects, fragments and
-                experiments.</p>
-        </section>
+      <section class="page-intro u-container">
+        <div>
+          <p class="eyebrow">archive / index</p>
+          <h1>All works,<br /><em>in one place.</em></h1>
+        </div>
+        <p class="page-lead">
+          A searchable, expandable index for finished works, ongoing projects,
+          fragments and experiments.
+        </p>
+      </section>
 
-        <section class="archive-index u-container">
-            <div class="archive-source-strip"><span>WORK DATABASE / <b data-status-total>156</b> RECORDS / <b data-status-public>151</b> PUBLIC</span><a href="video.html">VIDEO REGISTER / 126 SOURCE ROWS →</a><a href="media.html">MEDIA / 156 FOLDERS →</a><a href="network.html">NETWORK / RELATIONS →</a><a href="search.html">GLOBAL SEARCH →</a></div>
-            <div class="archive-toolbar">
-                <label class="terminal-field archive-search">SEARCH <input id="work-search" type="search" placeholder="title / medium / keyword"></label>
-                <div class="filter-group" role="group" aria-label="Filter works and directory presets">
-                    <button class="filter-button is-active" type="button" data-filter="all">All</button>
-                    <button class="filter-button filter-button--directory" type="button" data-filter="visual">Visual</button>
-                    <button class="filter-button filter-button--directory" type="button" data-filter="sound">Sound</button>
-                    <button class="filter-button filter-button--directory" type="button" data-filter="voice">Voice</button>
-                    <button class="filter-button filter-button--directory" type="button" data-filter="motion">Motion</button>
-                    <button class="filter-button filter-button--directory" type="button" data-filter="systems">Systems</button>
-                    <button class="filter-button" type="button" data-filter="art">Art</button>
-                    <button class="filter-button" type="button" data-filter="animation">Animation</button>
-                    <button class="filter-button" type="button" data-filter="cgi">CGI / 3D</button>
-                    <button class="filter-button" type="button" data-filter="audio">Audio</button>
-                    <button class="filter-button" type="button" data-filter="video">Video</button>
-                    <button class="filter-button" type="button" data-filter="vocal">Vocal Synth</button>
-                    <button class="filter-button" type="button" data-filter="interactive">Interactive</button>
-                    <button class="filter-button" type="button" data-filter="software">Software</button>
-                    <button class="filter-button" type="button" data-filter="games">Games</button>
-                    <button class="filter-button" type="button" data-filter="installation">Installation</button>
-                    <button class="filter-button" type="button" data-filter="performance">Performance</button>
-                    <button class="filter-button" type="button" data-filter="documentation">Documentation</button>
-                </div>
-                <span class="archive-current" data-active-directory>ALL / WORKS</span><span class="archive-count" data-count></span>
-            </div>
+      <section class="archive-index u-container">
+        <div class="archive-source-strip">
+          <span
+            >WORK DATABASE / <b data-status-total>156</b> RECORDS /
+            <b data-status-public>151</b> PUBLIC</span
+          ><a href="video.html">VIDEO REGISTER / 126 SOURCE ROWS →</a
+          ><a href="media.html">MEDIA / 156 FOLDERS →</a
+          ><a href="network.html">NETWORK / RELATIONS →</a
+          ><a href="search.html">GLOBAL SEARCH →</a>
+        </div>
+        <div class="archive-toolbar">
+          <label class="terminal-field archive-search"
+            >SEARCH
+            <input
+              id="work-search"
+              type="search"
+              placeholder="title / medium / keyword"
+          /></label>
+          <div
+            class="filter-group"
+            role="group"
+            aria-label="Filter works and directory presets"
+          >
+            <button
+              class="filter-button is-active"
+              type="button"
+              data-filter="all"
+            >
+              All
+            </button>
+            <button
+              class="filter-button filter-button--directory"
+              type="button"
+              data-filter="visual"
+            >
+              Visual
+            </button>
+            <button
+              class="filter-button filter-button--directory"
+              type="button"
+              data-filter="sound"
+            >
+              Sound
+            </button>
+            <button
+              class="filter-button filter-button--directory"
+              type="button"
+              data-filter="voice"
+            >
+              Voice
+            </button>
+            <button
+              class="filter-button filter-button--directory"
+              type="button"
+              data-filter="motion"
+            >
+              Motion
+            </button>
+            <button
+              class="filter-button filter-button--directory"
+              type="button"
+              data-filter="systems"
+            >
+              Systems
+            </button>
+            <button class="filter-button" type="button" data-filter="art">
+              Art
+            </button>
+            <button class="filter-button" type="button" data-filter="animation">
+              Animation
+            </button>
+            <button class="filter-button" type="button" data-filter="cgi">
+              CGI / 3D
+            </button>
+            <button class="filter-button" type="button" data-filter="audio">
+              Audio
+            </button>
+            <button class="filter-button" type="button" data-filter="video">
+              Video
+            </button>
+            <button class="filter-button" type="button" data-filter="vocal">
+              Vocal Synth
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="interactive"
+            >
+              Interactive
+            </button>
+            <button class="filter-button" type="button" data-filter="software">
+              Software
+            </button>
+            <button class="filter-button" type="button" data-filter="games">
+              Games
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="installation"
+            >
+              Installation
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="performance"
+            >
+              Performance
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="documentation"
+            >
+              Documentation
+            </button>
+          </div>
+          <span class="archive-current" data-active-directory>ALL / WORKS</span
+          ><span class="archive-count" data-count></span>
+        </div>
 
-            <div class="archive-table" data-archive-table aria-live="polite"></div>
-            <p class="small-note" style="margin-top:1rem">The public index is generated from the curated works manifest.
-                Research notes and unresolved material live separately in <a class="text-link"
-                    href="../ARCHIVE_MAP.md">ARCHIVE_MAP.md ↗</a>.</p>
-        </section>
+        <div class="archive-table" data-archive-table aria-live="polite"></div>
+        <p class="small-note" style="margin-top: 1rem">
+          The public index is generated from the curated works manifest.
+          Research notes and unresolved material live separately in
+          <a class="text-link" href="../ARCHIVE_MAP.md">ARCHIVE_MAP.md ↗</a>.
+        </p>
+      </section>
     </main>
 
-    <footer class="site-footer u-container"><span>© <span data-year></span> eli_lab</span><a href="../index.html">back
-            to selected ↗</a></footer>
+    <footer class="site-footer u-container">
+      <span>© <span data-year></span> eli_lab</span
+      ><a href="../index.html">back to selected ↗</a>
+    </footer>
     <script src="../scr/script_main.js"></script>
     <script src="../scr/catalog/works.js"></script>
-</body>
-
+  </body>
 </html>

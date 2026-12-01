@@ -45,6 +45,7 @@ The JSON manifest remains the source of truth for the public gallery.
 Keep the canonical work ID stable. Keep alternate spellings and source-specific names in aliases / `data/csv_entities.json` instead of creating duplicate records.
 
 For people and synthetic characters, distinguish:
+
 - source name
 - observed role
 - persona / character framing

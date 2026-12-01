@@ -793,464 +793,332 @@
     {
       "id": "font-awesome/fonts",
       "count": 1,
-      "paths": [
-        "font-awesome/fonts/fontawesome-webfont.svg"
-      ]
+      "paths": ["font-awesome/fonts/fontawesome-webfont.svg"]
     },
     {
       "id": "fonts/glyphicons-halflings-regular.svg",
       "count": 1,
-      "paths": [
-        "fonts/glyphicons-halflings-regular.svg"
-      ]
+      "paths": ["fonts/glyphicons-halflings-regular.svg"]
     },
     {
       "id": "images/Aud and Gen",
       "count": 1,
-      "paths": [
-        "images/Aud and Gen/audngen_preview.png"
-      ]
+      "paths": ["images/Aud and Gen/audngen_preview.png"]
     },
     {
       "id": "images/CG.png",
       "count": 1,
-      "paths": [
-        "images/CG.png"
-      ]
+      "paths": ["images/CG.png"]
     },
     {
       "id": "images/CGI.png",
       "count": 1,
-      "paths": [
-        "images/CGI.png"
-      ]
+      "paths": ["images/CGI.png"]
     },
     {
       "id": "images/Collaborations/Asya.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/Asya.png"
-      ]
+      "paths": ["images/Collaborations/Asya.png"]
     },
     {
       "id": "images/Collaborations/e6.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/e6.png"
-      ]
+      "paths": ["images/Collaborations/e6.png"]
     },
     {
       "id": "images/Collaborations/god.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/god.png"
-      ]
+      "paths": ["images/Collaborations/god.png"]
     },
     {
       "id": "images/Collaborations/igory.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/igory.png"
-      ]
+      "paths": ["images/Collaborations/igory.png"]
     },
     {
       "id": "images/Collaborations/julia.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/julia.png"
-      ]
+      "paths": ["images/Collaborations/julia.png"]
     },
     {
       "id": "images/Collaborations/varya.png",
       "count": 1,
-      "paths": [
-        "images/Collaborations/varya.png"
-      ]
+      "paths": ["images/Collaborations/varya.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_1.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_1.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_1.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_10.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_10.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_10.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_11.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_11.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_11.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_2.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_2.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_2.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_2_preview.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_2_preview.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_2_preview.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_3.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_3.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_3.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_4.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_4.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_4.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_5.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_5.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_5.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_6.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_6.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_6.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_7.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_7.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_7.png"]
     },
     {
       "id": "images/EWP Project/ewp_scr_8.png",
       "count": 1,
-      "paths": [
-        "images/EWP Project/ewp_scr_8.png"
-      ]
+      "paths": ["images/EWP Project/ewp_scr_8.png"]
     },
     {
       "id": "images/Performances/agonal_machines-banner.png",
       "count": 1,
-      "paths": [
-        "images/Performances/agonal_machines-banner.png"
-      ]
+      "paths": ["images/Performances/agonal_machines-banner.png"]
     },
     {
       "id": "images/Performances/meatbiennale.png",
       "count": 1,
-      "paths": [
-        "images/Performances/meatbiennale.png"
-      ]
+      "paths": ["images/Performances/meatbiennale.png"]
     },
     {
       "id": "images/Photoseries/photoseries_preview.png",
       "count": 1,
-      "paths": [
-        "images/Photoseries/photoseries_preview.png"
-      ]
+      "paths": ["images/Photoseries/photoseries_preview.png"]
     },
     {
       "id": "images/Portrait/Autoportraits",
       "count": 1,
-      "paths": [
-        "images/Portrait/Autoportraits/autoportrait_preview.png"
-      ]
+      "paths": ["images/Portrait/Autoportraits/autoportrait_preview.png"]
     },
     {
       "id": "images/Serial Experiments Lens/13p.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/13p.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/13p.png"]
     },
     {
       "id": "images/Serial Experiments Lens/aw.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/aw.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/aw.png"]
     },
     {
       "id": "images/Serial Experiments Lens/dimvar.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/dimvar.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/dimvar.png"]
     },
     {
       "id": "images/Serial Experiments Lens/frr.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/frr.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/frr.png"]
     },
     {
       "id": "images/Serial Experiments Lens/hej.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/hej.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/hej.png"]
     },
     {
       "id": "images/Serial Experiments Lens/henny.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/henny.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/henny.png"]
     },
     {
       "id": "images/Serial Experiments Lens/herr.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/herr.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/herr.png"]
     },
     {
       "id": "images/Serial Experiments Lens/hook.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/hook.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/hook.png"]
     },
     {
       "id": "images/Serial Experiments Lens/mount.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/mount.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/mount.png"]
     },
     {
       "id": "images/Serial Experiments Lens/octo1.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/octo1.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/octo1.png"]
     },
     {
       "id": "images/Serial Experiments Lens/sel preview 2.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/sel preview 2.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/sel preview 2.png"]
     },
     {
       "id": "images/Serial Experiments Lens/sel preview.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/sel preview.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/sel preview.png"]
     },
     {
       "id": "images/Serial Experiments Lens/shopp.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/shopp.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/shopp.png"]
     },
     {
       "id": "images/Serial Experiments Lens/strokes.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/strokes.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/strokes.png"]
     },
     {
       "id": "images/Serial Experiments Lens/swirl.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/swirl.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/swirl.png"]
     },
     {
       "id": "images/Serial Experiments Lens/wf.png",
       "count": 1,
-      "paths": [
-        "images/Serial Experiments Lens/wf.png"
-      ]
+      "paths": ["images/Serial Experiments Lens/wf.png"]
     },
     {
       "id": "images/animation.png",
       "count": 1,
-      "paths": [
-        "images/animation.png"
-      ]
+      "paths": ["images/animation.png"]
     },
     {
       "id": "images/audprg.png",
       "count": 1,
-      "paths": [
-        "images/audprg.png"
-      ]
+      "paths": ["images/audprg.png"]
     },
     {
       "id": "images/eli_lab logo_small.png",
       "count": 1,
-      "paths": [
-        "images/eli_lab logo_small.png"
-      ]
+      "paths": ["images/eli_lab logo_small.png"]
     },
     {
       "id": "images/eli_lab logo_transparent.png",
       "count": 1,
-      "paths": [
-        "images/eli_lab logo_transparent.png"
-      ]
+      "paths": ["images/eli_lab logo_transparent.png"]
     },
     {
       "id": "images/eli_lab_pattern.png",
       "count": 1,
-      "paths": [
-        "images/eli_lab_pattern.png"
-      ]
+      "paths": ["images/eli_lab_pattern.png"]
     },
     {
       "id": "images/evoturt-01_dark_square.png",
       "count": 1,
-      "paths": [
-        "images/evoturt-01_dark_square.png"
-      ]
+      "paths": ["images/evoturt-01_dark_square.png"]
     },
     {
       "id": "images/file 4096x4096_000060.png",
       "count": 1,
-      "paths": [
-        "images/file 4096x4096_000060.png"
-      ]
+      "paths": ["images/file 4096x4096_000060.png"]
     },
     {
       "id": "images/kasane_teto/djkg.png",
       "count": 1,
-      "paths": [
-        "images/kasane_teto/djkg.png"
-      ]
+      "paths": ["images/kasane_teto/djkg.png"]
     },
     {
       "id": "images/kasane_teto/ghj.png",
       "count": 1,
-      "paths": [
-        "images/kasane_teto/ghj.png"
-      ]
+      "paths": ["images/kasane_teto/ghj.png"]
     },
     {
       "id": "images/logo.svg",
       "count": 1,
-      "paths": [
-        "images/logo.svg"
-      ]
+      "paths": ["images/logo.svg"]
     },
     {
       "id": "images/mus.png",
       "count": 1,
-      "paths": [
-        "images/mus.png"
-      ]
+      "paths": ["images/mus.png"]
     },
     {
       "id": "images/myface.png",
       "count": 1,
-      "paths": [
-        "images/myface.png"
-      ]
+      "paths": ["images/myface.png"]
     },
     {
       "id": "images/perfm.png",
       "count": 1,
-      "paths": [
-        "images/perfm.png"
-      ]
+      "paths": ["images/perfm.png"]
     },
     {
       "id": "images/portr.png",
       "count": 1,
-      "paths": [
-        "images/portr.png"
-      ]
+      "paths": ["images/portr.png"]
     },
     {
       "id": "images/portrait_1.png",
       "count": 1,
-      "paths": [
-        "images/portrait_1.png"
-      ]
+      "paths": ["images/portrait_1.png"]
     },
     {
       "id": "images/portrait_2.png",
       "count": 1,
-      "paths": [
-        "images/portrait_2.png"
-      ]
+      "paths": ["images/portrait_2.png"]
     },
     {
       "id": "images/profile.png",
       "count": 1,
-      "paths": [
-        "images/profile.png"
-      ]
+      "paths": ["images/profile.png"]
     },
     {
       "id": "images/video.png",
       "count": 1,
-      "paths": [
-        "images/video.png"
-      ]
+      "paths": ["images/video.png"]
     },
     {
       "id": "images/workinprogress 600x300.png",
       "count": 1,
-      "paths": [
-        "images/workinprogress 600x300.png"
-      ]
+      "paths": ["images/workinprogress 600x300.png"]
     },
     {
       "id": "images/workinprogress 700x450.png",
       "count": 1,
-      "paths": [
-        "images/workinprogress 700x450.png"
-      ]
+      "paths": ["images/workinprogress 700x450.png"]
     },
     {
       "id": "images/workinprogress 750x450.png",
       "count": 1,
-      "paths": [
-        "images/workinprogress 750x450.png"
-      ]
+      "paths": ["images/workinprogress 750x450.png"]
     },
     {
       "id": "images/workinprogress 750x500.png",
       "count": 1,
-      "paths": [
-        "images/workinprogress 750x500.png"
-      ]
+      "paths": ["images/workinprogress 750x500.png"]
     },
     {
       "id": "images/workinprogress 900x300.png",
       "count": 1,
-      "paths": [
-        "images/workinprogress 900x300.png"
-      ]
+      "paths": ["images/workinprogress 900x300.png"]
     },
     {
       "id": "images/ПЕСНИ ДЛЯ НАРОДА.png",
       "count": 1,
-      "paths": [
-        "images/ПЕСНИ ДЛЯ НАРОДА.png"
-      ]
+      "paths": ["images/ПЕСНИ ДЛЯ НАРОДА.png"]
     }
   ]
 }

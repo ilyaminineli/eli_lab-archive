@@ -11,15 +11,9 @@
       "status": "confirmed",
       "media_dir": "media/works/ewp-project/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/ewproject"
-      ],
-      "external_sources": [
-        "https://www.youtube.com/watch?v=997vBAqNjm0"
-      ],
-      "video_source_ids": [
-        "gL7di-eXDmE"
-      ],
+      "sources": ["https://github.com/ilyaminineli/ewproject"],
+      "external_sources": ["https://www.youtube.com/watch?v=997vBAqNjm0"],
+      "video_source_ids": ["gL7di-eXDmE"],
       "credits": [
         {
           "entityId": "ilya-minin",
@@ -98,9 +92,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "gL7di-eXDmE"
-      ],
+      "source_video_ids": ["gL7di-eXDmE"],
       "source_context": [
         "A mysterious traveler returns to his transformed hometown, where familiar places have become surreal landscapes and fragmented memories. Moving between decaying urban spaces, dreamlike plains, encounters with locals and another outsider, he is forced to confront his own divided identity and the uncertain boundary between memory, perception and truth.",
         "Rather than presenting a conventional linear narrative, EWP Project uses metaphorical storytelling, surreal environments and subconscious imagery to explore belonging, memory, personal transformation and the search for self."
@@ -119,15 +111,9 @@
       "status": "legacy",
       "media_dir": "media/works/bogorodskoe/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://www.youtube.com/watch?v=_KpvIF-fgs8"
-      ],
-      "video_source_ids": [
-        "_KpvIF-fgs8"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://www.youtube.com/watch?v=_KpvIF-fgs8"],
+      "video_source_ids": ["_KpvIF-fgs8"],
       "credits": [
         {
           "entityId": "julia-baranyuk",
@@ -206,9 +192,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "_KpvIF-fgs8"
-      ],
+      "source_video_ids": ["_KpvIF-fgs8"],
       "source_context": [
         "Bogorodskoye (2022) is an experimental short film and comedy video series by Ilya Minin (Eli) and Yulia Baranyuk, inspired by the local history, theater, music, dancing, and fairground traditions of Bogorodskoye.",
         "Set against the cultural world of late-19th-century Bogorodskoye, the project explores a place remembered through carnival, absurdity, performance, and chaotic everyday life. The series is based on local-history essays and articles collected in Bogorodskoye. Pages of History: A Collection of Local-History Essays and Articles by T. Z. Biryukova and A. V. Bugrov."
@@ -224,16 +208,12 @@
       "status": "documented",
       "media_dir": "media/works/the-last-day-of-kasane-teto/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [
         "https://www.youtube.com/",
         "https://i--active--space.orgs.biz/"
       ],
-      "video_source_ids": [
-        "qxnTJGDGPWc"
-      ],
+      "video_source_ids": ["qxnTJGDGPWc"],
       "credits": [
         {
           "entityId": "videodrome",
@@ -257,9 +237,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "qxnTJGDGPWc"
-      ],
+      "source_video_ids": ["qxnTJGDGPWc"],
       "source_context": [
         "The Last Day of Kasane Teto is an experimental animated short by Ilya Minin (Eli) exploring the fragile boundary between light and darkness.",
         "Through Kasane Teto's final journey, the film turns an iconic virtual character into a vessel for questions about connection, isolation, inner demons, suffering and transformation."
@@ -275,13 +253,9 @@
       "status": "confirmed",
       "media_dir": "media/works/triple-baka/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
-      "video_source_ids": [
-        "MK1-yavSP3k"
-      ],
+      "video_source_ids": ["MK1-yavSP3k"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -299,9 +273,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "MK1-yavSP3k"
-      ],
+      "source_video_ids": ["MK1-yavSP3k"],
       "source_context": [
         "I made this animation because sometimes reality falters. A fog-stranded stroll, three strangers and an abandoned barn… those things aren’t “just an excuse.”",
         "This cartoon is less about Teto, Miku, or Neru and more about how my brain translates cracks in existence. A 2008 track trickles through it all — Triple Baka — but here, the rhythm's warped and three idiots (me, them, whatever) caught in a loop labeled Tuesday."
@@ -320,9 +292,7 @@
       "status": "confirmed",
       "media_dir": "media/works/3d-essentials/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -355,9 +325,7 @@
       "status": "confirmed",
       "media_dir": "media/works/semi-spatial-apartment/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -390,12 +358,8 @@
       "status": "documented",
       "media_dir": "media/works/untitled-3/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://vladey.net/ru/lot/9223"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://vladey.net/ru/lot/9223"],
       "video_source_ids": [],
       "credits": [
         {
@@ -433,9 +397,7 @@
       "status": "confirmed",
       "media_dir": "media/works/jewish-gift/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -468,9 +430,7 @@
       "status": "documented",
       "media_dir": "media/works/lab-announcement-3/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [
         "https://eliasadams.bandcamp.com/album/lab-announcement-3"
       ],
@@ -516,9 +476,7 @@
       "status": "candidate",
       "media_dir": "media/works/blue-neon/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -551,9 +509,7 @@
       "status": "candidate",
       "media_dir": "media/works/no-one-is-listening/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -586,9 +542,7 @@
       "status": "confirmed",
       "media_dir": "media/works/eugene/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eugene-utau"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eugene-utau"],
       "external_sources": [
         "https://eliasadams.github.io/eugene-utau/",
         "https://github.com/ELIASADAMS/eugene-utau/releases"
@@ -661,12 +615,8 @@
       "status": "confirmed",
       "media_dir": "media/works/iirai/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Iirai"
-      ],
-      "external_sources": [
-        "https://ilyaminineli.github.io/Iirai/"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Iirai"],
+      "external_sources": ["https://ilyaminineli.github.io/Iirai/"],
       "video_source_ids": [],
       "credits": [
         {
@@ -740,12 +690,8 @@
       "status": "confirmed",
       "media_dir": "media/works/hiro/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/text-to-ust"
-      ],
-      "external_sources": [
-        "https://github.com/ilyaminineli/text-to-ust"
-      ],
+      "sources": ["https://github.com/ilyaminineli/text-to-ust"],
+      "external_sources": ["https://github.com/ilyaminineli/text-to-ust"],
       "video_source_ids": [],
       "credits": [
         {
@@ -783,12 +729,8 @@
       "status": "confirmed",
       "media_dir": "media/works/belial/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Belial_8"
-      ],
-      "external_sources": [
-        "https://github.com/ilyaminineli/Belial_8"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Belial_8"],
+      "external_sources": ["https://github.com/ilyaminineli/Belial_8"],
       "video_source_ids": [],
       "credits": [],
       "process": [],
@@ -820,9 +762,7 @@
       "status": "confirmed",
       "media_dir": "media/works/pipeline-hub/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_pipeline_hub"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_pipeline_hub"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -861,9 +801,7 @@
       "status": "confirmed",
       "media_dir": "media/works/gonki-i-tochka/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/gonkiitochka"
-      ],
+      "sources": ["https://github.com/ilyaminineli/gonkiitochka"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -912,12 +850,8 @@
       "status": "confirmed",
       "media_dir": "media/works/jihanki/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/jihanki-site"
-      ],
-      "external_sources": [
-        "https://github.com/ilyaminineli/jihanki-site"
-      ],
+      "sources": ["https://github.com/ilyaminineli/jihanki-site"],
+      "external_sources": ["https://github.com/ilyaminineli/jihanki-site"],
       "video_source_ids": [],
       "credits": [
         {
@@ -959,9 +893,7 @@
           "note": "JIHANKI develops as an interactive archive around the field material."
         }
       ],
-      "exhibitions": [
-        "SAIKONEON / Lake Saiko, Japan"
-      ],
+      "exhibitions": ["SAIKONEON / Lake Saiko, Japan"],
       "publications": [],
       "technical_notes": [
         "Static web application; no backend or build step.",
@@ -993,9 +925,7 @@
       "status": "confirmed",
       "media_dir": "media/works/antokolskyj/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Antokolskyj"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Antokolskyj"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -1064,13 +994,9 @@
       "status": "confirmed",
       "media_dir": "media/works/pleiir/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Pleiir"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Pleiir"],
       "external_sources": [],
-      "video_source_ids": [
-        "fVjXju_4J5E"
-      ],
+      "video_source_ids": ["fVjXju_4J5E"],
       "credits": [
         {
           "entityId": "ilya-minin",
@@ -1099,9 +1025,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "fVjXju_4J5E"
-      ],
+      "source_video_ids": ["fVjXju_4J5E"],
       "source_context": [
         "As a huge fan of DVAR, I created this unofficial animation to depict their latest incredible song \"Pleiir.\"\nI tried to capture the energy and emotion of the track, bringing to life the feelings and stories that DVAR inspires in me."
       ],
@@ -1116,9 +1040,7 @@
       "status": "documented",
       "media_dir": "media/works/videodrome/",
       "media_status": "staged",
-      "sources": [
-        "https://i--active--space.orgs.biz/"
-      ],
+      "sources": ["https://i--active--space.orgs.biz/"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -1151,9 +1073,7 @@
       "status": "documented",
       "media_dir": "media/works/live-one-gog/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -1186,9 +1106,7 @@
       "status": "documented",
       "media_dir": "media/works/magic-orgy/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com/album/magic-orgy"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com/album/magic-orgy"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -1221,9 +1139,7 @@
       "status": "documented",
       "media_dir": "media/works/teqcnuilogiogistie/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com/album/teqcnuilogiogistie"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com/album/teqcnuilogiogistie"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -1297,9 +1213,7 @@
         "https://www.youtube.com/watch?v=wpBQbRItMnc"
       ],
       "external_sources": [],
-      "video_source_ids": [
-        "wpBQbRItMnc"
-      ],
+      "video_source_ids": ["wpBQbRItMnc"],
       "credits": [
         {
           "entityId": "toshimitsu-kobayashi",
@@ -1342,9 +1256,7 @@
           "note": "Fuji Five Lakes / Aokigahara / Lake Saiko field journey and audiovisual reconstruction."
         }
       ],
-      "exhibitions": [
-        "Japan / Fuji-area fieldwork; SAIKONEON context"
-      ],
+      "exhibitions": ["Japan / Fuji-area fieldwork; SAIKONEON context"],
       "publications": [],
       "technical_notes": [],
       "selected_images": [],
@@ -1359,17 +1271,13 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "wpBQbRItMnc"
-      ],
+      "source_video_ids": ["wpBQbRItMnc"],
       "source_context": [
         "山は覚えている｜The Mountain Remembers is an experimental audiovisual work created from a journey through Mount Fuji, the Fuji Five Lakes, Aokigahara, and Lake Saiko.",
         "The film is built from places I actually visited, field recordings made during the journey, and fragments of memory. Roads, forests, shrines, tunnels, lakes, vending machines, voices and distant mechanical sounds gradually become something less like a travel diary and more like a landscape remembering itself."
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Special Thanks:"
-      ]
+      "source_credit_lines": ["Special Thanks:"]
     },
     "six-yokai": {
       "work_id": "six-yokai",
@@ -1384,9 +1292,7 @@
         "https://www.youtube.com/watch?v=X1lK-y6ms2o"
       ],
       "external_sources": [],
-      "video_source_ids": [
-        "X1lK-y6ms2o"
-      ],
+      "video_source_ids": ["X1lK-y6ms2o"],
       "credits": [],
       "process": [
         "Fictional yokai documentary built as an homage to Japanese folklore programs, kaidan broadcasts and forgotten educational television.",
@@ -1422,17 +1328,13 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "X1lK-y6ms2o"
-      ],
+      "source_video_ids": ["X1lK-y6ms2o"],
       "source_context": [
         "富士山六大妖怪 — Six Yokai of Mount Fuji is a fictional yokai documentary created as an homage to Japanese folklore programs, kaidan broadcasts, and the strange visual language of old educational television.",
         "According to the fictional oral traditions and old records presented in the film, six yokai have lived around the foothills of Mount Fuji:"
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Voice: ポス・ユージーン (友人 / Eugene)"
-      ]
+      "source_credit_lines": ["Voice: ポス・ユージーン (友人 / Eugene)"]
     },
     "in-her-20s": {
       "work_id": "in-her-20s",
@@ -1442,9 +1344,7 @@
       "status": "confirmed",
       "media_dir": "media/works/in-her-20s/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=OcFF8Med9fQ"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=OcFF8Med9fQ"],
       "external_sources": [],
       "video_source_ids": [
         "DoYyGbaN1tE",
@@ -1499,9 +1399,7 @@
         "The piece moves through fragments of hospitals, ambulances, two moons, medication, red throats, silence and a girl who has become impossible to reach. Rather than telling a linear story, the video reconstructs a memory through distorted language, found-footage-like imagery and fragmented voices."
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Vocals: 茜音イーライ (Akane Iirai)"
-      ]
+      "source_credit_lines": ["Vocals: 茜音イーライ (Akane Iirai)"]
     },
     "childs-sky": {
       "work_id": "childs-sky",
@@ -1511,13 +1409,9 @@
       "status": "confirmed",
       "media_dir": "media/works/childs-sky/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=T4N2ELKcowI"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=T4N2ELKcowI"],
       "external_sources": [],
-      "video_source_ids": [
-        "T4N2ELKcowI"
-      ],
+      "video_source_ids": ["T4N2ELKcowI"],
       "credits": [],
       "process": [
         "Original UTAU audiovisual work using fragments of childhood memory and an unreachable landscape.",
@@ -1552,9 +1446,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "T4N2ELKcowI"
-      ],
+      "source_video_ids": ["T4N2ELKcowI"],
       "source_context": [
         "子供の空 (Kodomo no Sora / Child's Sky) is an original UTAU audiovisual work featuring 重音テト (Kasane Teto) and 茜音イーライ (Akane Iirai).",
         "The song moves through fragments of pain, voices, wind, fire, butterflies, white fingers, abandoned paths and a strange white trunk growing from a river. What begins as a memory gradually becomes an unstable landscape where childhood, absence and something impossible overlap."
@@ -1572,24 +1464,15 @@
       "status": "confirmed",
       "media_dir": "media/works/someones-voice/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=TJROlmgboT8"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=TJROlmgboT8"],
       "external_sources": [],
-      "video_source_ids": [
-        "TJROlmgboT8"
-      ],
+      "video_source_ids": ["TJROlmgboT8"],
       "credits": [],
       "process": [
         "Original UTAU work centered on a voice inside the head that gradually becomes more real than the speaker.",
         "The piece belongs to the 2026 synthetic-voice branch around Akane Iirai."
       ],
-      "materials": [
-        "UTAU vocal",
-        "Akane Iirai",
-        "audio",
-        "video"
-      ],
+      "materials": ["UTAU vocal", "Akane Iirai", "audio", "video"],
       "chronology": [
         {
           "year": "2026-07-04",
@@ -1609,9 +1492,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "TJROlmgboT8"
-      ],
+      "source_video_ids": ["TJROlmgboT8"],
       "source_context": [
         "The song explores the quiet moment when your thoughts stop feeling like your own — when overthinking makes words lose their shape, your reflection begins to feel slightly wrong, and another voice starts to sound almost comforting.",
         "By the end, it becomes difficult to tell whether you are following that voice, or whether it has been leading you all along."
@@ -1627,9 +1508,7 @@
       "status": "confirmed",
       "media_dir": "media/works/afraid-of-happiness/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=K9z59T5WcG0"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=K9z59T5WcG0"],
       "external_sources": [],
       "video_source_ids": [
         "apbx1EJ1Mtg",
@@ -1699,12 +1578,8 @@
       "status": "confirmed",
       "media_dir": "media/works/fighting-postmodernism/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=O0JdFj6ZYUQ"
-      ],
-      "external_sources": [
-        "https://www.youtube.com/watch?v=O0JdFj6ZYUQ"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=O0JdFj6ZYUQ"],
+      "external_sources": ["https://www.youtube.com/watch?v=O0JdFj6ZYUQ"],
       "video_source_ids": [],
       "credits": [
         {
@@ -1742,9 +1617,7 @@
       "status": "confirmed",
       "media_dir": "media/works/kagome-kagome/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=Z5YlhWNQC58"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=Z5YlhWNQC58"],
       "external_sources": [],
       "video_source_ids": [
         "QrCdYSfzz0o",
@@ -1816,9 +1689,7 @@
       "status": "confirmed",
       "media_dir": "media/works/get-hit-below/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=i-LO9ksv9MQ"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=i-LO9ksv9MQ"],
       "external_sources": [],
       "video_source_ids": [
         "thTfSHRGUMk",
@@ -1909,13 +1780,9 @@
       "status": "confirmed",
       "media_dir": "media/works/tetopocalypsis/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=LqmzfxUYRPI"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=LqmzfxUYRPI"],
       "external_sources": [],
-      "video_source_ids": [
-        "LqmzfxUYRPI"
-      ],
+      "video_source_ids": ["LqmzfxUYRPI"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -1933,9 +1800,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "LqmzfxUYRPI"
-      ],
+      "source_video_ids": ["LqmzfxUYRPI"],
       "source_links": [],
       "source_credit_lines": []
     },
@@ -1947,9 +1812,7 @@
       "status": "confirmed",
       "media_dir": "media/works/fukkireta/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=yrhaxUmj_3A"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=yrhaxUmj_3A"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -1982,13 +1845,9 @@
       "status": "confirmed",
       "media_dir": "media/works/pjesma-pro-ljubov/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=ckv0rXGN2L0"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=ckv0rXGN2L0"],
       "external_sources": [],
-      "video_source_ids": [
-        "ckv0rXGN2L0"
-      ],
+      "video_source_ids": ["ckv0rXGN2L0"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2006,9 +1865,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "ckv0rXGN2L0"
-      ],
+      "source_video_ids": ["ckv0rXGN2L0"],
       "source_context": [
         "“Pjesma pro Ljubov” is an experimental music video by geztålt, built from mixed-media collage, cutting, Dada techniques, Gestalt associations, psychological imagery, and audiovisual chaos.",
         "Love appears here as a delightful paradox: something deeply human that can feel simultaneously intimate and unreachable. Passion becomes routine, desire becomes uncertainty, and the ideal of love collides with everyday reality. Is it an evolutionary mechanism, a soulful connection, or simply a beautiful contradiction?"
@@ -2024,14 +1881,9 @@
       "status": "confirmed",
       "media_dir": "media/works/taming-the-serpent/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=InpJyuAuIyM"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=InpJyuAuIyM"],
       "external_sources": [],
-      "video_source_ids": [
-        "hjlXcHSFisY",
-        "InpJyuAuIyM"
-      ],
+      "video_source_ids": ["hjlXcHSFisY", "InpJyuAuIyM"],
       "credits": [
         {
           "entityId": "julia-baranyuk",
@@ -2062,13 +1914,9 @@
           "note": "Performance recorded at Winzavod Center for Contemporary Art, Moscow."
         }
       ],
-      "exhibitions": [
-        "Winzavod Center for Contemporary Art, Moscow"
-      ],
+      "exhibitions": ["Winzavod Center for Contemporary Art, Moscow"],
       "publications": [],
-      "technical_notes": [
-        "Camera: Vasiliy Ivanov."
-      ],
+      "technical_notes": ["Camera: Vasiliy Ivanov."],
       "selected_images": [],
       "archival_notes": [],
       "questions_to_resolve": [],
@@ -2079,10 +1927,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "hjlXcHSFisY",
-        "InpJyuAuIyM"
-      ],
+      "source_video_ids": ["hjlXcHSFisY", "InpJyuAuIyM"],
       "source_context": [
         "This is a compilation of my tracks from various projects between 2017 and 2024.\nThe tracks and photos were selected by @Hozain2007.",
         "00:00:00 - Ilya Minin (Eli) - Metaliminal OST\n00:02:42 - Ilya Minin (Eli) - Taming The Serpent: Part 5: Ziggurat's Fall\n00:09:58 - geztålt - Bad Carnal\n00:13:10 - geztålt Margaj-Sergaj - (live 2024)\n00:14:52 - Ilya Minin (Eli) - Kettleblalling the Potcallck\n00:20:04 - geztålt - Intermedia\n00:25:15 - Ilya Minin (Eli) - Efaosiyl\n00:29:14 - elias adams - Darren\n00:34:14 - elias adams - Span The King\n00:39:15 - elias adams - KOLNING\n00:45:19 - elias adams - Ray\n00:49:25 - elias adams - Der Monologe Des Psychiaters\n00:56:49 - elias adams - You Have Gone Too Far\n00:59:30 - elias adams - Shark\n01:04:56 - tanerlach - Inchrust\n01:09:02 - geztålt - ᛕᚴᚹᛇᚻᚺᛇ ᚻᚣ ᚢᚣᛔᚖᛋᛕᛇ\n01:10:06 - elias adams - Glycine\n01:16:46 - elias adams - Unfearless Mix\n01:26:30 - tanerlach - Seven\n01:29:46 - elias adams - Debris III\n01:33:09 - elias adams - fluite-friendly (live 2019)\n01:37:54 - elias adams Her First Sex\n01:43:33 - elias adams - Receiver\n01:49:45 - elias adams - Difraction City\n01:59:32 - elias adams - Idranath"
@@ -2101,13 +1946,9 @@
       "status": "confirmed",
       "media_dir": "media/works/showreel-2024/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=kUCLW8sF78U"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=kUCLW8sF78U"],
       "external_sources": [],
-      "video_source_ids": [
-        "kUCLW8sF78U"
-      ],
+      "video_source_ids": ["kUCLW8sF78U"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2125,16 +1966,12 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "kUCLW8sF78U"
-      ],
+      "source_video_ids": ["kUCLW8sF78U"],
       "source_context": [
         "Zdravej!\nMy name is Minin Ilya (Eli). \nBeing an artist, I represent contemporary art through the computer. \nMy vision is a mixture of bold solutions and experiments.",
         "What I usually do:\n 🔻Designing CG and animations with an original style\n 🔻Integration of modern trends and ideas into projects\n 🔻Contemporary Art, exhibition programs\n 🔻Experiments and non-standard approaches"
       ],
-      "source_links": [
-        "https://eliasadams.github.io/eli_lab"
-      ],
+      "source_links": ["https://eliasadams.github.io/eli_lab"],
       "source_credit_lines": []
     },
     "mudak": {
@@ -2145,14 +1982,9 @@
       "status": "confirmed",
       "media_dir": "media/works/mudak/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=zEs_ET6rTkk"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=zEs_ET6rTkk"],
       "external_sources": [],
-      "video_source_ids": [
-        "zEs_ET6rTkk",
-        "mGKYctn7TOo"
-      ],
+      "video_source_ids": ["zEs_ET6rTkk", "mGKYctn7TOo"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2170,18 +2002,13 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "zEs_ET6rTkk",
-        "mGKYctn7TOo"
-      ],
+      "source_video_ids": ["zEs_ET6rTkk", "mGKYctn7TOo"],
       "source_context": [
         "Lyrics:\nГоворят в художественной среде любят курить. \nЭто правда. \nПотому что ты мудак!\nНо как же тогда быть? \nПотому что ты мудак! \nИ жизнь, и искусство – это не что иное, \nКак проявления одного и того же вселенского \nЗаговора. \nА я думаю, неправда. \nПотому что ты мудак!",
         "Это, скорее, похоже на пыльный шелк судьбы,\nВокруг столько пыли и мольбы. \nНо для меня это представление говорит \nО художественном кризисе\nО духовном кризисе!\nНа самом деле всё гораздо проще:\nПотому что ты мудак!\nА!"
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Lyrics:"
-      ]
+      "source_credit_lines": ["Lyrics:"]
     },
     "dymohod": {
       "work_id": "dymohod",
@@ -2191,13 +2018,9 @@
       "status": "confirmed",
       "media_dir": "media/works/dymohod/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=2fLbsIePb-U"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=2fLbsIePb-U"],
       "external_sources": [],
-      "video_source_ids": [
-        "2fLbsIePb-U"
-      ],
+      "video_source_ids": ["2fLbsIePb-U"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2215,17 +2038,13 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "2fLbsIePb-U"
-      ],
+      "source_video_ids": ["2fLbsIePb-U"],
       "source_context": [
         "The story revolves around Kasane Teto, surrounded by her beloved friends who have come to support her on the set.",
         "The contrast between the carefree life of the capital's residents, who are busy with overpriced shopping, and the harsh reality of the heroine, who has to clean the chimney tomorrow, emphasizes the main idea: life is not always easy, but with friends around, all difficulties are surmountable.  \n\"Dymohod\" is not just a music video, but a statement about friendship, loyalty and the importance of appreciating loved ones, especially in difficult moments."
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Lyrics:"
-      ]
+      "source_credit_lines": ["Lyrics:"]
     },
     "muyskaya-depressiya": {
       "work_id": "muyskaya-depressiya",
@@ -2235,13 +2054,9 @@
       "status": "confirmed",
       "media_dir": "media/works/muyskaya-depressiya/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=RgT3XGULiKA"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=RgT3XGULiKA"],
       "external_sources": [],
-      "video_source_ids": [
-        "RgT3XGULiKA"
-      ],
+      "video_source_ids": ["RgT3XGULiKA"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2259,9 +2074,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "RgT3XGULiKA"
-      ],
+      "source_video_ids": ["RgT3XGULiKA"],
       "source_context": [
         "«Мужская депрессия» (2022) is a video art work by Ilya Minin (Eli) and sasha e b about depression, emotional isolation, and the loss of connection with the world.",
         "The work uses the contrast between colour and black-and-white imagery as a visual metaphor for an inner struggle: between emotional intensity and emptiness, the desire to live and despair, self-expression and the loss of self."
@@ -2281,13 +2094,9 @@
       "status": "confirmed",
       "media_dir": "media/works/greater-than-lesser/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=UuNT2WaKdqg"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=UuNT2WaKdqg"],
       "external_sources": [],
-      "video_source_ids": [
-        "UuNT2WaKdqg"
-      ],
+      "video_source_ids": ["UuNT2WaKdqg"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2305,9 +2114,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "UuNT2WaKdqg"
-      ],
+      "source_video_ids": ["UuNT2WaKdqg"],
       "source_context": [
         "Greater Than Lesser is an experimental video art piece that explores the fine line between perception and feeling. Based on the idea that “to see less is to love less,” the work immerses the viewer in a meditative visual space.",
         "In this video, Ilya Minin (Eli) uses minimalist imagery and metaphors to raise questions about the depth of human relationships and how our vision shapes our hearts."
@@ -2323,13 +2130,9 @@
       "status": "confirmed",
       "media_dir": "media/works/vegetables/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=HZJoPfHkqTU"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=HZJoPfHkqTU"],
       "external_sources": [],
-      "video_source_ids": [
-        "HZJoPfHkqTU"
-      ],
+      "video_source_ids": ["HZJoPfHkqTU"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2347,17 +2150,12 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "HZJoPfHkqTU"
-      ],
+      "source_video_ids": ["HZJoPfHkqTU"],
       "source_context": [
         "A short experimental audiovisual work by Ilya Minin (Eli) and Igor Yanovsky, built around a playful and absurd reflection on vegetables, friendship, kindness, and the strange relationships we create with ordinary objects and images."
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Video: Ilya Minin (Eli)",
-        "Music: geztalt"
-      ]
+      "source_credit_lines": ["Video: Ilya Minin (Eli)", "Music: geztalt"]
     },
     "agonal-machines": {
       "work_id": "agonal-machines",
@@ -2367,9 +2165,7 @@
       "status": "confirmed",
       "media_dir": "media/works/agonal-machines/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=HSd6hCtQogI"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=HSd6hCtQogI"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2402,13 +2198,9 @@
       "status": "confirmed",
       "media_dir": "media/works/industrial-sanitation/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=5xEy5C2iNIY"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=5xEy5C2iNIY"],
       "external_sources": [],
-      "video_source_ids": [
-        "5xEy5C2iNIY"
-      ],
+      "video_source_ids": ["5xEy5C2iNIY"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2426,9 +2218,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "5xEy5C2iNIY"
-      ],
+      "source_video_ids": ["5xEy5C2iNIY"],
       "source_context": [
         "To see the dynamics and spirituality of industrial sanitation and occupational hygiene, to understand the theme and realize the connection between industrial sanitation and occupational hygiene, watch this video about industrial sanitation and occupational hygiene in the context of art."
       ],
@@ -2443,13 +2233,9 @@
       "status": "confirmed",
       "media_dir": "media/works/enlightenment-i/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=j1hq6xUp420"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=j1hq6xUp420"],
       "external_sources": [],
-      "video_source_ids": [
-        "j1hq6xUp420"
-      ],
+      "video_source_ids": ["j1hq6xUp420"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2467,9 +2253,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "j1hq6xUp420"
-      ],
+      "source_video_ids": ["j1hq6xUp420"],
       "source_context": [
         "Просвещение — передача, распространение знаний и культуры, а также и система воспитательно-образовательных мероприятий и учреждений в каком-либо государстве.\n@geztaltlab"
       ],
@@ -2484,13 +2268,9 @@
       "status": "confirmed",
       "media_dir": "media/works/ritual-big-fridge/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=omNsIl61tlY"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=omNsIl61tlY"],
       "external_sources": [],
-      "video_source_ids": [
-        "omNsIl61tlY"
-      ],
+      "video_source_ids": ["omNsIl61tlY"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2508,9 +2288,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "omNsIl61tlY"
-      ],
+      "source_video_ids": ["omNsIl61tlY"],
       "source_context": [
         "Если вы задобрите его дух, ваша душа больше не голодает. А если не пожалуетесь на еду и получите щедрый дар - он больше не будет вас грызть."
       ],
@@ -2525,13 +2303,9 @@
       "status": "confirmed",
       "media_dir": "media/works/evocation-turtur/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=4Z-8Cek0qP4"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=4Z-8Cek0qP4"],
       "external_sources": [],
-      "video_source_ids": [
-        "4Z-8Cek0qP4"
-      ],
+      "video_source_ids": ["4Z-8Cek0qP4"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2549,9 +2323,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "4Z-8Cek0qP4"
-      ],
+      "source_video_ids": ["4Z-8Cek0qP4"],
       "source_context": [
         "Смогут ли трое смертных, отправившихся на поиски простой идеи и располагающих новейшими технологиями, выстоять перед натиском утраченного откровения и не отравиться естественным знанием подобно яду?",
         "Главный Маг, ассистент и Симпосиарх вызовут дух Большой Черепахи, исполнят ритуал эвокации и задобрят духа щедрыми дарами."
@@ -2567,13 +2339,9 @@
       "status": "confirmed",
       "media_dir": "media/works/who-is-vova-lilo/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=uYuEx85d8s0"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=uYuEx85d8s0"],
       "external_sources": [],
-      "video_source_ids": [
-        "uYuEx85d8s0"
-      ],
+      "video_source_ids": ["uYuEx85d8s0"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2591,9 +2359,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "uYuEx85d8s0"
-      ],
+      "source_video_ids": ["uYuEx85d8s0"],
       "source_context": [
         "In this mockumentary, Ilya Minin (Eli) investigates the phenomenon of one of the most mysterious figures of the St. Petersburg underground. Wife-mushroom, an avoska bag full of potatoes, traces leading nowhere — fragments of testimony gradually construct the image of a person who may exist somewhere between reality, rumour and urban legend.",
         "The film explores elusive reality and the mechanisms through which contemporary myths are created. Rather than providing a definitive answer, the investigation becomes a story about collective memory, underground culture, absurdity and the desire to believe that the legend is real."
@@ -2609,9 +2375,7 @@
       "status": "confirmed",
       "media_dir": "media/works/w-video-collage/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=5YdNlRgHuuk"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=5YdNlRgHuuk"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2644,9 +2408,7 @@
       "status": "confirmed",
       "media_dir": "media/works/baron/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=JchqmZXJ6vQ"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=JchqmZXJ6vQ"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2679,9 +2441,7 @@
       "status": "confirmed",
       "media_dir": "media/works/bessonitsa/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=C3VIPDPRKlg"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=C3VIPDPRKlg"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2714,13 +2474,9 @@
       "status": "confirmed",
       "media_dir": "media/works/found-tape/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=w5zqAkpGa_c"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=w5zqAkpGa_c"],
       "external_sources": [],
-      "video_source_ids": [
-        "w5zqAkpGa_c"
-      ],
+      "video_source_ids": ["w5zqAkpGa_c"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2738,9 +2494,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "w5zqAkpGa_c"
-      ],
+      "source_video_ids": ["w5zqAkpGa_c"],
       "source_context": [
         "Смертоносная видеокассета - зелёная видеокассета, найденная в заброшенном загородном доме. На обороте написано, что она содержит проклятие, убивающее всех, кто её посмотрит, через 777 дней."
       ],
@@ -2755,9 +2509,7 @@
       "status": "confirmed",
       "media_dir": "media/works/estetish-tape/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=cKYk2ivIVfE"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=cKYk2ivIVfE"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2790,13 +2542,9 @@
       "status": "confirmed",
       "media_dir": "media/works/balance-2020/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=WZVXwfq9-GM"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=WZVXwfq9-GM"],
       "external_sources": [],
-      "video_source_ids": [
-        "WZVXwfq9-GM"
-      ],
+      "video_source_ids": ["WZVXwfq9-GM"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2814,15 +2562,11 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "WZVXwfq9-GM"
-      ],
+      "source_video_ids": ["WZVXwfq9-GM"],
       "source_context": [
         "photo and music by elias adams\n#experimental #ambient #drone #techno #post_genre #noise #soundart #leftfield #field_recordings"
       ],
-      "source_links": [
-        "https://vk.com/idminish"
-      ],
+      "source_links": ["https://vk.com/idminish"],
       "source_credit_lines": []
     },
     "receiver-2019": {
@@ -2833,13 +2577,9 @@
       "status": "confirmed",
       "media_dir": "media/works/receiver-2019/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=Z85lawGhz7c"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=Z85lawGhz7c"],
       "external_sources": [],
-      "video_source_ids": [
-        "Z85lawGhz7c"
-      ],
+      "video_source_ids": ["Z85lawGhz7c"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2857,9 +2597,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "Z85lawGhz7c"
-      ],
+      "source_video_ids": ["Z85lawGhz7c"],
       "source_links": [],
       "source_credit_lines": []
     },
@@ -2871,13 +2609,9 @@
       "status": "confirmed",
       "media_dir": "media/works/nature-2019/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=zHZmUDA9Yao"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=zHZmUDA9Yao"],
       "external_sources": [],
-      "video_source_ids": [
-        "zHZmUDA9Yao"
-      ],
+      "video_source_ids": ["zHZmUDA9Yao"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2895,9 +2629,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "zHZmUDA9Yao"
-      ],
+      "source_video_ids": ["zHZmUDA9Yao"],
       "source_context": [
         "Данный видеоарт имеет структуру японского хайку, с некоторыми незначительными изменениями, и призван передать морфологию японской поэзии хайку на видео.",
         "В классическом хайку при переводе на другие языки оно делится на три строчки. Тут же оно делится на три абзаца и каждый абзац – равновесомый.\nЦентральное место занимает природный образ, явно или неявно соотнесённый с жизнью человека.\nХайку пишут только в настоящем времени: автор записывает свои непосредственные впечатления от только что увиденного или услышанного. Сказать много, используя лишь немного слов, — главный принцип\nхайку."
@@ -2913,9 +2645,7 @@
       "status": "confirmed",
       "media_dir": "media/works/rebirth/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=sFDSXxvOOHw"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=sFDSXxvOOHw"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -2948,13 +2678,9 @@
       "status": "confirmed",
       "media_dir": "media/works/arctic-2019/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=QR332-HNIPU"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=QR332-HNIPU"],
       "external_sources": [],
-      "video_source_ids": [
-        "QR332-HNIPU"
-      ],
+      "video_source_ids": ["QR332-HNIPU"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -2972,15 +2698,11 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "QR332-HNIPU"
-      ],
+      "source_video_ids": ["QR332-HNIPU"],
       "source_context": [
         "Music and video sequence inspired by new-age style musical DVDs and videotapes filled with nonexistent worlds of ideal shapes, bizarre old-fashioned graphic effect and bright-faded colors. Music has flowing temperate composition using traditional surrounding synths, ambient guitars and experimental harmonies."
       ],
-      "source_links": [
-        "https://vk.com/eliasadams"
-      ],
+      "source_links": ["https://vk.com/eliasadams"],
       "source_credit_lines": []
     },
     "frr": {
@@ -2991,13 +2713,9 @@
       "status": "confirmed",
       "media_dir": "media/works/frr/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=nWsUhtZun9g"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=nWsUhtZun9g"],
       "external_sources": [],
-      "video_source_ids": [
-        "nWsUhtZun9g"
-      ],
+      "video_source_ids": ["nWsUhtZun9g"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -3015,9 +2733,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "nWsUhtZun9g"
-      ],
+      "source_video_ids": ["nWsUhtZun9g"],
       "source_context": [
         "ELIAS ADAMS - FRR\n.\nЧувствуйте себя как дома! \nПодпишитесь на меня:\nГугл - https://plus.google.com/1085510159276...\nВконтакте - https://vk.com/idminish\nКнига-лицо - https://www.facebook.com/elias.consta...\nМоя почта - https://passport.yandex.ru/profile\nГалактикка - https://galactikka.com/106216\n.\nДобавляю всех! Не стесняйтесь - отвечаю на все вопросы!\n.\nЕсли вы вдруг захотите поддержать меня материально, то можете кинуть монетку - от этого канал станет только круче!\nQIWI Wallet +7915224353"
       ],
@@ -3038,13 +2754,9 @@
       "status": "confirmed",
       "media_dir": "media/works/pticess/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=Vs-0XkFOY_c"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=Vs-0XkFOY_c"],
       "external_sources": [],
-      "video_source_ids": [
-        "Vs-0XkFOY_c"
-      ],
+      "video_source_ids": ["Vs-0XkFOY_c"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -3062,9 +2774,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "Vs-0XkFOY_c"
-      ],
+      "source_video_ids": ["Vs-0XkFOY_c"],
       "source_context": [
         "ELIAS ADAMS - PTICESS\n.\nЧувствуйте себя как дома! \nПодпишитесь на меня:\nГугл - https://plus.google.com/1085510159276...\nВконтакте - https://vk.com/idminish\nКнига-лицо - https://www.facebook.com/elias.consta...\nМоя почта - https://passport.yandex.ru/profile\nГалактикка - https://galactikka.com/106216\n.\nДобавляю всех! Не стесняйтесь - отвечаю на все вопросы!\n.\nЕсли вы вдруг захотите поддержать меня материально, то можете кинуть монетку - от этого канал станет только круче!\nQIWI Wallet +7915224353"
       ],
@@ -3085,13 +2795,9 @@
       "status": "confirmed",
       "media_dir": "media/works/insects-2018/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=ZmDWPp12Pak"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=ZmDWPp12Pak"],
       "external_sources": [],
-      "video_source_ids": [
-        "ZmDWPp12Pak"
-      ],
+      "video_source_ids": ["ZmDWPp12Pak"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -3109,9 +2815,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "ZmDWPp12Pak"
-      ],
+      "source_video_ids": ["ZmDWPp12Pak"],
       "source_context": [
         "BAOS © 2016-2018 - https://vk.com/eliasadams\n.\nЧувствуйте себя как дома! \nПодпишитесь на меня:\nГугл - https://plus.google.com/1085510159276...\nВконтакте - https://vk.com/idminish\nКнига-лицо - https://www.facebook.com/elias.consta...\nМоя почта - https://passport.yandex.ru/profile\nГалактикка - https://galactikka.com/106216\n.\nДобавляю всех! Не стесняйтесь - отвечаю на все вопросы!\n.\nЕсли вы вдруг захотите поддержать меня материально, то можете кинуть монетку - от этого канал станет только круче!\nQIWI Wallet +7915224353"
       ],
@@ -3133,14 +2837,9 @@
       "status": "confirmed",
       "media_dir": "media/works/idiopathic/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=_9U7qgEkcpA"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=_9U7qgEkcpA"],
       "external_sources": [],
-      "video_source_ids": [
-        "_9U7qgEkcpA",
-        "25iX75ntROo"
-      ],
+      "video_source_ids": ["_9U7qgEkcpA", "25iX75ntROo"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -3158,10 +2857,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "_9U7qgEkcpA",
-        "25iX75ntROo"
-      ],
+      "source_video_ids": ["_9U7qgEkcpA", "25iX75ntROo"],
       "source_context": [
         "Brain Activity in Order to the Sky © 2016-2018.\n.\nЧувствуйте себя как дома! \nПодпишитесь на меня:\nГугл - https://plus.google.com/1085510159276...\nВконтакте - https://vk.com/idminish\nКнига-лицо - https://www.facebook.com/elias.consta...\nМоя почта - https://passport.yandex.ru/profile\nГалактикка - https://galactikka.com/106216\n.\nДобавляю всех! Не стесняйтесь - отвечаю на все вопросы!\n.\nЕсли вы вдруг захотите поддержать меня материально, то можете кинуть монетку - от этого канал станет только круче!\nQIWI Wallet +7915224353"
       ],
@@ -3192,9 +2888,7 @@
         "https://www.youtube.com/@elilab"
       ],
       "external_sources": [],
-      "video_source_ids": [
-        "LhG2-rGY2eY"
-      ],
+      "video_source_ids": ["LhG2-rGY2eY"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -3212,9 +2906,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "LhG2-rGY2eY"
-      ],
+      "source_video_ids": ["LhG2-rGY2eY"],
       "source_context": [
         "An experimental audiovisual reinterpretation of Bill Withers' \"Ain't No Sunshine,\" featuring Kasane Teto. A blend of surreal storytelling, uncanny liminal visuals, and dark VocalSynth arrangement.",
         "Original Song: \"Ain't No Sunshine\" by Bill Withers\nVocal: Kasane Teto (重音テト)\nArrangement, Visuals & Video Art: Ilya Minin (Eli)"
@@ -3234,9 +2926,7 @@
       "status": "documented",
       "media_dir": "media/works/parallel-vienna-2026/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3321,9 +3011,7 @@
       "status": "confirmed",
       "media_dir": "media/works/pattern-generator/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-pattern-generator"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-pattern-generator"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -3362,9 +3050,7 @@
       "status": "confirmed",
       "media_dir": "media/works/synthv-custom-scripts/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_sv_scripts"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_sv_scripts"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -3444,9 +3130,7 @@
       "status": "confirmed",
       "media_dir": "media/works/assembly-line-challenge/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Assembly-Line-Challenge"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Assembly-Line-Challenge"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3479,9 +3163,7 @@
       "status": "confirmed",
       "media_dir": "media/works/bloody/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3514,9 +3196,7 @@
       "status": "confirmed",
       "media_dir": "media/works/bloody-2/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3549,9 +3229,7 @@
       "status": "confirmed",
       "media_dir": "media/works/bonza/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3584,9 +3262,7 @@
       "status": "confirmed",
       "media_dir": "media/works/portraits-2020/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3619,9 +3295,7 @@
       "status": "confirmed",
       "media_dir": "media/works/unreal-2020/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3654,9 +3328,7 @@
       "status": "confirmed",
       "media_dir": "media/works/serial-experiments-lens/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3689,9 +3361,7 @@
       "status": "confirmed",
       "media_dir": "media/works/serial-experiments-lens-set-one/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3724,9 +3394,7 @@
       "status": "legacy",
       "media_dir": "media/works/uncanny-bar/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3759,9 +3427,7 @@
       "status": "confirmed",
       "media_dir": "media/works/single-photos-2021-22/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3794,9 +3460,7 @@
       "status": "confirmed",
       "media_dir": "media/works/mixed-technique-2022/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3829,9 +3493,7 @@
       "status": "confirmed",
       "media_dir": "media/works/painting-studies-2022/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -3960,9 +3622,7 @@
       "status": "documented",
       "media_dir": "media/works/pereizobretenie-punk/",
       "media_status": "staged",
-      "sources": [
-        "https://t.me/s/artnagrada?before=7142"
-      ],
+      "sources": ["https://t.me/s/artnagrada?before=7142"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4016,9 +3676,7 @@
       "status": "documented",
       "media_dir": "media/works/ppp-2018/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4051,9 +3709,7 @@
       "status": "documented",
       "media_dir": "media/works/muse-2019/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4086,9 +3742,7 @@
       "status": "documented",
       "media_dir": "media/works/pattern-2021/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4121,9 +3775,7 @@
       "status": "documented",
       "media_dir": "media/works/ugol-visual-programming/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4162,9 +3814,7 @@
       "status": "documented",
       "media_dir": "media/works/telegraph-kinetic-coding/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4203,9 +3853,7 @@
       "status": "documented",
       "media_dir": "media/works/system-s3/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4244,9 +3892,7 @@
       "status": "documented",
       "media_dir": "media/works/memory-of-touch/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4285,9 +3931,7 @@
       "status": "documented",
       "media_dir": "media/works/asc-eight-channel/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4320,9 +3964,7 @@
       "status": "documented",
       "media_dir": "media/works/holidays-sa-2021/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4355,9 +3997,7 @@
       "status": "documented",
       "media_dir": "media/works/redd-2021/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4390,9 +4030,7 @@
       "status": "documented",
       "media_dir": "media/works/smoles-2021/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4425,9 +4063,7 @@
       "status": "documented",
       "media_dir": "media/works/meatpacking-part-1/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4466,9 +4102,7 @@
       "status": "documented",
       "media_dir": "media/works/meatpacking-part-2/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4507,9 +4141,7 @@
       "status": "legacy",
       "media_dir": "media/works/concert-at-la-2014/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4542,9 +4174,7 @@
       "status": "documented",
       "media_dir": "media/works/peredelano-conf-2023/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4583,9 +4213,7 @@
       "status": "documented",
       "media_dir": "media/works/msu-sound-art-lecture-2023/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4624,9 +4252,7 @@
       "status": "candidate",
       "media_dir": "media/works/seven-hills-m7/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/nanatsu-no-oka-no-manko"
-      ],
+      "sources": ["https://github.com/ilyaminineli/nanatsu-no-oka-no-manko"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4659,9 +4285,7 @@
       "status": "private",
       "media_dir": "media/works/echo-of-eden/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/slavabogu"
-      ],
+      "sources": ["https://github.com/ilyaminineli/slavabogu"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4694,9 +4318,7 @@
       "status": "candidate",
       "media_dir": "media/works/frow/",
       "media_status": "staged",
-      "sources": [
-        "https://t.me/ilyaminineli"
-      ],
+      "sources": ["https://t.me/ilyaminineli"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4729,9 +4351,7 @@
       "status": "candidate",
       "media_dir": "media/works/opossum/",
       "media_status": "staged",
-      "sources": [
-        "https://t.me/ilyaminineli"
-      ],
+      "sources": ["https://t.me/ilyaminineli"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4764,9 +4384,7 @@
       "status": "candidate",
       "media_dir": "media/works/birthday-gift-eli-to-elly/",
       "media_status": "staged",
-      "sources": [
-        "https://t.me/ilyaminineli"
-      ],
+      "sources": ["https://t.me/ilyaminineli"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4799,9 +4417,7 @@
       "status": "candidate",
       "media_dir": "media/works/saint-sin-gift/",
       "media_status": "staged",
-      "sources": [
-        "https://t.me/ilyaminineli"
-      ],
+      "sources": ["https://t.me/ilyaminineli"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4834,9 +4450,7 @@
       "status": "confirmed",
       "media_dir": "media/works/geztalt/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [
         "dMIQJYp796A",
@@ -4893,11 +4507,7 @@
         "https://www.youtube.com/watch?v=yrhaxUmj_3A",
         "https://vk.com/eliasadams"
       ],
-      "source_credit_lines": [
-        "Music: geztålt",
-        "Thanks to:",
-        "Lyrics:"
-      ]
+      "source_credit_lines": ["Music: geztålt", "Thanks to:", "Lyrics:"]
     },
     "daly-syndrome": {
       "work_id": "daly-syndrome",
@@ -4907,9 +4517,7 @@
       "status": "confirmed",
       "media_dir": "media/works/daly-syndrome/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/Daly-Syndrome"
-      ],
+      "sources": ["https://github.com/ilyaminineli/Daly-Syndrome"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -4963,9 +4571,7 @@
       "status": "candidate",
       "media_dir": "media/works/desolation-odissey/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -4998,9 +4604,7 @@
       "status": "candidate",
       "media_dir": "media/works/elysium/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5069,9 +4673,7 @@
       "status": "documented",
       "media_dir": "media/works/sleepdom/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/sleepdom"
-      ],
+      "sources": ["https://github.com/ilyaminineli/sleepdom"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5104,9 +4706,7 @@
       "status": "candidate",
       "media_dir": "media/works/night-mafia/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5139,12 +4739,8 @@
       "status": "documented",
       "media_dir": "media/works/spring-story/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://www.youtube.com/watch?v=xTysVDBJwpE"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://www.youtube.com/watch?v=xTysVDBJwpE"],
       "video_source_ids": [],
       "credits": [],
       "process": [],
@@ -5176,12 +4772,8 @@
       "status": "documented",
       "media_dir": "media/works/winter-story/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://www.youtube.com/watch?v=P-SJO5ZmFTo"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://www.youtube.com/watch?v=P-SJO5ZmFTo"],
       "video_source_ids": [],
       "credits": [],
       "process": [],
@@ -5213,9 +4805,7 @@
       "status": "documented",
       "media_dir": "media/works/aibolit-sashaeb/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/sashaeb"
-      ],
+      "sources": ["https://github.com/ilyaminineli/sashaeb"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -5264,12 +4854,8 @@
       "status": "documented",
       "media_dir": "media/works/re-punk/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/punk_exhibition"
-      ],
-      "external_sources": [
-        "https://t.me/s/artnagrada?before=7142"
-      ],
+      "sources": ["https://github.com/ilyaminineli/punk_exhibition"],
+      "external_sources": ["https://t.me/s/artnagrada?before=7142"],
       "video_source_ids": [],
       "credits": [
         {
@@ -5307,9 +4893,7 @@
       "status": "documented",
       "media_dir": "media/works/geztalt-j-2025/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com/album/j"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com/album/j"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5342,9 +4926,7 @@
       "status": "documented",
       "media_dir": "media/works/geztalt-person-2025/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5377,9 +4959,7 @@
       "status": "documented",
       "media_dir": "media/works/geztalt-delta-2025/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5412,9 +4992,7 @@
       "status": "documented",
       "media_dir": "media/works/geztalt-ost-2025/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com/album/ost"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com/album/ost"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5447,9 +5025,7 @@
       "status": "documented",
       "media_dir": "media/works/geztalt-other-2025/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5482,9 +5058,7 @@
       "status": "documented",
       "media_dir": "media/works/red-box/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5553,9 +5127,7 @@
       "status": "documented",
       "media_dir": "media/works/redux-to-the-breath-2/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5588,9 +5160,7 @@
       "status": "documented",
       "media_dir": "media/works/rakkaani/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5623,9 +5193,7 @@
       "status": "documented",
       "media_dir": "media/works/amp/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5658,9 +5226,7 @@
       "status": "documented",
       "media_dir": "media/works/patanormal/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5693,9 +5259,7 @@
       "status": "documented",
       "media_dir": "media/works/bad-kase-of-indiscretion/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5728,9 +5292,7 @@
       "status": "documented",
       "media_dir": "media/works/valera-grandpa-music/",
       "media_status": "staged",
-      "sources": [
-        "https://eliasadams.bandcamp.com"
-      ],
+      "sources": ["https://eliasadams.bandcamp.com"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5763,9 +5325,7 @@
       "status": "documented",
       "media_dir": "media/works/london-hello/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5798,9 +5358,7 @@
       "status": "documented",
       "media_dir": "media/works/orthofuture/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5833,9 +5391,7 @@
       "status": "documented",
       "media_dir": "media/works/pacanbalet/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5868,9 +5424,7 @@
       "status": "documented",
       "media_dir": "media/works/cg-design-online-shop/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5903,9 +5457,7 @@
       "status": "documented",
       "media_dir": "media/works/album-covers-archive/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5938,9 +5490,7 @@
       "status": "documented",
       "media_dir": "media/works/logo-archive/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -5973,9 +5523,7 @@
       "status": "documented",
       "media_dir": "media/works/cg-3d-design-archive/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6008,9 +5556,7 @@
       "status": "candidate",
       "media_dir": "media/works/teto-character-studies/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6043,9 +5589,7 @@
       "status": "documented",
       "media_dir": "media/works/ewp-presentation-archive/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6078,9 +5622,7 @@
       "status": "documented",
       "media_dir": "media/works/captured-bodies-soundtrack/",
       "media_status": "staged",
-      "sources": [
-        "https://mdfschool.ru/files/catalogs/catalog-2021.pdf"
-      ],
+      "sources": ["https://mdfschool.ru/files/catalogs/catalog-2021.pdf"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -6124,9 +5666,7 @@
       "status": "private",
       "media_dir": "media/works/who-is-eli/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/who-is-eli"
-      ],
+      "sources": ["https://github.com/ilyaminineli/who-is-eli"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -6165,9 +5705,7 @@
       "status": "private",
       "media_dir": "media/works/song-creator/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6200,9 +5738,7 @@
       "status": "private",
       "media_dir": "media/works/vocaloid-jazz-album-2026/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -6251,9 +5787,7 @@
       "status": "documented",
       "media_dir": "media/works/parallel-vienna-alexander-zaloopin/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -6292,9 +5826,7 @@
       "status": "documented",
       "media_dir": "media/works/parallel-vienna-oleg-ustinov/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-archive"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-archive"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [
@@ -6333,9 +5865,7 @@
       "status": "documented",
       "media_dir": "media/works/no-skin/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6368,9 +5898,7 @@
       "status": "private",
       "media_dir": "media/works/eli-lab-mv/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_mv"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_mv"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6403,9 +5931,7 @@
       "status": "documented",
       "media_dir": "media/works/eli-lab-mv-titler/",
       "media_status": "staged",
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab-mv-titler"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab-mv-titler"],
       "external_sources": [],
       "video_source_ids": [],
       "credits": [],
@@ -6438,13 +5964,9 @@
       "status": "confirmed",
       "media_dir": "media/works/teto-2026-manifesto/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=Bv-4aHjHbf0"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=Bv-4aHjHbf0"],
       "external_sources": [],
-      "video_source_ids": [
-        "Bv-4aHjHbf0"
-      ],
+      "video_source_ids": ["Bv-4aHjHbf0"],
       "credits": [
         {
           "entityId": "kasane-teto",
@@ -6468,9 +5990,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "Bv-4aHjHbf0"
-      ],
+      "source_video_ids": ["Bv-4aHjHbf0"],
       "source_context": [
         "Kasane Teto's 2026 Manifesto is a surreal, satirical New Year's address from the voice of Kasane Teto to the chaotic world of UTAU, vocal synthesis, internet communities and digital culture.",
         "Framed as a fictional political speech, Teto looks back on 2025, declares a new era of vocal synthesis progress, and calls on her imagined comrades to charge into 2026. The work mixes synthetic voice, internet absurdity, community satire and exaggerated manifesto rhetoric."
@@ -6486,13 +6006,9 @@
       "status": "confirmed",
       "media_dir": "media/works/kuleshov-effect/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=XKdVkUc8q80"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=XKdVkUc8q80"],
       "external_sources": [],
-      "video_source_ids": [
-        "XKdVkUc8q80"
-      ],
+      "video_source_ids": ["XKdVkUc8q80"],
       "credits": [
         {
           "entityId": "varvara-kuleshova",
@@ -6539,9 +6055,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "XKdVkUc8q80"
-      ],
+      "source_video_ids": ["XKdVkUc8q80"],
       "source_context": [
         "Видеоарт Варвары Кулешовой и Ильи Минина (Eli) использует передовые методы видеомонтажа в интересах создания художественного образа «вселенского сгустка, в который сливаются все смыслы и смыслы», бунтующего бессознательного, рождающегося во снах.",
         "Для того чтобы подчеркнуть острую и напряженную борьбу человека с хаосом, коммуникационные возможности видео позволяют избежать потери визуальной энергии при использовании технологий, характерных для кино. \nТаким образом, достигается своеобразная «слияние» природы и искусства, что побуждает зрителя внимательно следить за ходом монтажа."
@@ -6557,13 +6071,9 @@
       "status": "documented",
       "media_dir": "media/works/linearna-zaležnost/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=wvOA4AV6ytU"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=wvOA4AV6ytU"],
       "external_sources": [],
-      "video_source_ids": [
-        "wvOA4AV6ytU"
-      ],
+      "video_source_ids": ["wvOA4AV6ytU"],
       "credits": [
         {
           "entityId": "ivan-netkachev",
@@ -6587,9 +6097,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "wvOA4AV6ytU"
-      ],
+      "source_video_ids": ["wvOA4AV6ytU"],
       "source_context": [
         "Linear dependency in sound art refers to the relationship between different sound elements that create a coherent and harmonious composition. \nIt involves the arrangement of sounds in a structured and logical manner, where each sound contributes to the overall narrative or emotional impact of the piece. \nUnderstanding the concept of linear dependency allows sound artists to craft immersive experiences by controlling the progression, development, and interplay of sounds to convey a specific message or evoke particular feelings within the listener. \nMastering linear dependency in sound art can lead to more impactful and resonant sonic creations."
       ],
@@ -6604,13 +6112,9 @@
       "status": "documented",
       "media_dir": "media/works/serval-man/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=ypP4UKUWvpw"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=ypP4UKUWvpw"],
       "external_sources": [],
-      "video_source_ids": [
-        "ypP4UKUWvpw"
-      ],
+      "video_source_ids": ["ypP4UKUWvpw"],
       "credits": [],
       "process": [],
       "materials": [],
@@ -6628,17 +6132,12 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "ypP4UKUWvpw"
-      ],
+      "source_video_ids": ["ypP4UKUWvpw"],
       "source_context": [
         "Leptailurus serval is a wild cat native to  ̶R̶u̶s̶s̶i̶a̶  Africa. Across its range, it occurs in protected areas, and hunting it is either prohibited or regulated in range countries."
       ],
       "source_links": [],
-      "source_credit_lines": [
-        "Starring: Serval Sirius",
-        "Editing: Eli"
-      ]
+      "source_credit_lines": ["Starring: Serval Sirius", "Editing: Eli"]
     },
     "trurly-fierndship": {
       "work_id": "trurly-fierndship",
@@ -6648,13 +6147,9 @@
       "status": "documented",
       "media_dir": "media/works/trurly-fierndship/",
       "media_status": "staged",
-      "sources": [
-        "https://www.youtube.com/watch?v=B610CDVHkJY"
-      ],
+      "sources": ["https://www.youtube.com/watch?v=B610CDVHkJY"],
       "external_sources": [],
-      "video_source_ids": [
-        "B610CDVHkJY"
-      ],
+      "video_source_ids": ["B610CDVHkJY"],
       "credits": [
         {
           "entityId": "geztalt-project",
@@ -6678,9 +6173,7 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "source_video_ids": [
-        "B610CDVHkJY"
-      ],
+      "source_video_ids": ["B610CDVHkJY"],
       "source_context": [
         "Friendship is a delicate matter, involving the choice of a companion to share the journey of life, which can often lead to moments of confusion and misunderstanding. Those who truly understand us may not always see our quirks in the same way, yet they choose to remain by our side. In the complex dynamics of friendship, there is laughter, there is tears, and there are times when we may find ourselves in disagreement, all while attempting to appear in control. It is perhaps in embracing these paradoxes that we find the true essence of our humanity."
       ],
@@ -6702,15 +6195,9 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://vk.com/eliasadams"
-      ],
-      "video_source_ids": [
-        "qn902QYS6ik"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://vk.com/eliasadams"],
+      "video_source_ids": ["qn902QYS6ik"],
       "credits": [],
       "process": [],
       "materials": [
@@ -6735,9 +6222,7 @@
         "The source identifies 35 as a track on the R11Я album and gives BAOS / Helsingborg release metadata.",
         "The archive retains the original ELIAS ADAMS naming as a documented historical release context."
       ],
-      "source_links": [
-        "https://vk.com/eliasadams"
-      ],
+      "source_links": ["https://vk.com/eliasadams"],
       "source_credit_lines": [
         "Artist: ELIAS ADAMS",
         "Album: R11Я",
@@ -6760,15 +6245,9 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://vk.com/eliasadams"
-      ],
-      "video_source_ids": [
-        "155inL5YMjI"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://vk.com/eliasadams"],
+      "video_source_ids": ["155inL5YMjI"],
       "credits": [],
       "process": [],
       "materials": [
@@ -6793,9 +6272,7 @@
         "The source identifies HEHD as the title track of HEHD (The First Place For You), with BAOS release metadata.",
         "Genre tags in the source are ambient, experimental and analogue."
       ],
-      "source_links": [
-        "https://vk.com/eliasadams"
-      ],
+      "source_links": ["https://vk.com/eliasadams"],
       "source_credit_lines": [
         "Artist: ELIAS ADAMS",
         "Album: HEHD (The First Place For You)",
@@ -6818,15 +6295,9 @@
         "04-still-*.*",
         "05-context-*.*"
       ],
-      "sources": [
-        "https://github.com/ilyaminineli/eli_lab_official"
-      ],
-      "external_sources": [
-        "https://vk.com/eliasadams"
-      ],
-      "video_source_ids": [
-        "m5F8hrWrmro"
-      ],
+      "sources": ["https://github.com/ilyaminineli/eli_lab_official"],
+      "external_sources": ["https://vk.com/eliasadams"],
+      "video_source_ids": ["m5F8hrWrmro"],
       "credits": [],
       "process": [],
       "materials": [
@@ -6851,9 +6322,7 @@
         "The source identifies m3adows as a single released through BAOS in Helsingborg.",
         "The source tags the release as ambient, experimental and analogue."
       ],
-      "source_links": [
-        "https://vk.com/eliasadams"
-      ],
+      "source_links": ["https://vk.com/eliasadams"],
       "source_credit_lines": [
         "ELIAS ADAMS — m3adows (single)",
         "BAOS",

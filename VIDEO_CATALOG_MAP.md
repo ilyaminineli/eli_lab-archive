@@ -70,7 +70,7 @@ This file preserves the YouTube export as a discovery layer. Repeated teaser/sho
 - **geztålt – Enlightenment I** — 2022 — [YouTube](https://www.youtube.com/watch?v=j1hq6xUp420) — related: geztalt
 - **geztålt – Ритуал для Большого Холодильника** — 2022 — [YouTube](https://www.youtube.com/watch?v=omNsIl61tlY) — related: geztalt
 - **Evocation Turtur — The Great Turtle Summoning Ritual** — 2022 — [YouTube](https://www.youtube.com/watch?v=4Z-8Cek0qP4)
-- **Who is Vova Lilo  The Myth of a Man — Mockumentary** — 2022 — [YouTube](https://www.youtube.com/watch?v=uYuEx85d8s0)
+- **Who is Vova Lilo The Myth of a Man — Mockumentary** — 2022 — [YouTube](https://www.youtube.com/watch?v=uYuEx85d8s0)
 - **W — Experimental Video Collage | Ilya Minin (Eli)** — 2022 — [YouTube](https://www.youtube.com/watch?v=5YdNlRgHuuk)
 - **4 июля 2022 г.** — 2022 — [YouTube](https://www.youtube.com/watch?v=SzK9wA1_RqU)
 - **1 — Experimental Video Study | Ilya Minin (Eli)** — 2022 — [YouTube](https://www.youtube.com/watch?v=4iDHaZ6RXg4)
@@ -131,7 +131,6 @@ Each canonical work should be able to reference one or more YouTube source rows.
 ## Provenance note
 
 The normalized index is derived from titles and descriptions; it is a discovery aid, not a final authorship or chronology authority. Canonical work metadata should still be checked against the original repository, artist site, release page or exhibition record.
-
 
 ## Canonical work join
 

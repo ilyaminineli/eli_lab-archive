@@ -5,6 +5,7 @@ The archive used to route records through hash anchors on category pages. That d
 The historical category-page audit found **92** manifest records without local anchors. Canonical routing is now being moved to `record.html?id=WORK_ID`, so these old anchor gaps are no longer the authoritative link path.
 
 Examples:
+
 - lab-announcement-3 → pgs/audio.html
 - pipeline-hub → pgs/software.html
 - antokolskyj → pgs/animation.html
@@ -87,12 +88,14 @@ Examples:
 - redd-2021 → pgs/documentation.html
 
 ## Fix
+
 - Every canonical work should route to `pgs/record.html?id=WORK_ID`.
 - Category pages are curated views, not the database.
 - Related works should use the same canonical record route.
 - Video source rows should link to their canonical parent work where relation confidence is established.
 
 ## Current site-level routing state
+
 - Primary navigation is normalized to INDEX / WORKS / MAP / DOCS / PEOPLE / CV on every HTML page.
 - Medium directories render from the same public `works.json` manifest and now expose local search.
 - `pgs/search.html` provides unified search across works and network entities.
@@ -101,10 +104,12 @@ Examples:
 - `pgs/video.html` remains a source-level register, while `pgs/motion.html` is the canonical motion directory.
 
 ## Known content-depth gaps
+
 - Most works now have a short description, but only a subset have thumbnails or dedicated process/media dossiers.
 - The Video register is exhaustive, but 57 source rows still need manual canonical normalization.
 - Art-practice subseries still lack individual child records for every named photograph/collage/painting.
 - Several game pages remain ambiguous source traces and need project-specific verification.
 
 ## UI audit note
+
 Network filtering now hides non-matching project cards through the shared `.is-hidden` rule; the old implementation only hid archive table rows.

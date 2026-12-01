@@ -38,46 +38,31 @@
       "id": "e6",
       "name": "e/6",
       "type": "collaborator",
-      "aliases": [
-        "e/6",
-        "e6"
-      ]
+      "aliases": ["e/6", "e6"]
     },
     {
       "id": "spalah79",
       "name": "Spalah79 / Spalah",
       "type": "collaborator",
-      "aliases": [
-        "Spalah"
-      ]
+      "aliases": ["Spalah"]
     },
     {
       "id": "blikk",
       "name": "Blikk / BVLKK",
       "type": "collaborator",
-      "aliases": [
-        "@blikkcg",
-        "BVLKK",
-        "blikkcg"
-      ]
+      "aliases": ["@blikkcg", "BVLKK", "blikkcg"]
     },
     {
       "id": "marusia-izdebska",
       "name": "Marysia Izdebska",
       "type": "collaborator",
-      "aliases": [
-        "Marusia Izdebska",
-        "Marysia Izdebska"
-      ]
+      "aliases": ["Marusia Izdebska", "Marysia Izdebska"]
     },
     {
       "id": "julia-baranyuk",
       "name": "Julia Baranyuk",
       "type": "collaborator",
-      "aliases": [
-        "Yulia Baranyuk",
-        "Юлия Баранюк"
-      ]
+      "aliases": ["Yulia Baranyuk", "Юлия Баранюк"]
     },
     {
       "id": "anna-yuytova",
@@ -135,10 +120,7 @@
       "id": "eikton",
       "name": "eikton",
       "type": "technical collaborator",
-      "aliases": [
-        "Eikton",
-        "eikton"
-      ]
+      "aliases": ["Eikton", "eikton"]
     },
     {
       "id": "schenchik",
@@ -194,10 +176,7 @@
       "id": "kasane-teto",
       "name": "Kasane Teto",
       "type": "synthetic character / voice",
-      "aliases": [
-        "重音テト",
-        "Kasane Teto"
-      ]
+      "aliases": ["重音テト", "Kasane Teto"]
     },
     {
       "id": "chis-a",
@@ -213,17 +192,13 @@
       "id": "dynakyris",
       "name": "DYNAKYRIS",
       "type": "technical collaborator / vocal programmer",
-      "aliases": [
-        "ダイナキリス"
-      ]
+      "aliases": ["ダイナキリス"]
     },
     {
       "id": "basil-ivanov",
       "name": "Basil Ivanov",
       "type": "special thanks / collaborator",
-      "aliases": [
-        "Basil"
-      ]
+      "aliases": ["Basil"]
     },
     {
       "id": "artbasil",
@@ -235,9 +210,7 @@
       "id": "vasiliy-ivanov",
       "name": "Vasiliy Ivanov",
       "type": "camera / participant",
-      "aliases": [
-        "Vasily Ivanov"
-      ]
+      "aliases": ["Vasily Ivanov"]
     },
     {
       "id": "hose",
@@ -249,33 +222,25 @@
       "id": "varvara-kuleshova",
       "name": "Varvara Kuleshova",
       "type": "artist / collaborator",
-      "aliases": [
-        "Варвара Кулешова"
-      ]
+      "aliases": ["Варвара Кулешова"]
     },
     {
       "id": "ivan-netkachev",
       "name": "Ivan Netkachev",
       "type": "model / participant",
-      "aliases": [
-        "Иван Неткачев"
-      ]
+      "aliases": ["Иван Неткачев"]
     },
     {
       "id": "toshimitsu-kobayashi",
       "name": "Toshimitsu Kobayashi",
       "type": "special thanks / Japan field context",
-      "aliases": [
-        "小林 利充"
-      ]
+      "aliases": ["小林 利充"]
     },
     {
       "id": "masagire-miura",
       "name": "Masagire Miura",
       "type": "special thanks / Japan field context",
-      "aliases": [
-        "三浦 正重"
-      ]
+      "aliases": ["三浦 正重"]
     },
     {
       "id": "anna-malakhova",
@@ -1244,11 +1209,7 @@
       "id": "geztalt-project",
       "name": "geztålt",
       "type": "collective / music project",
-      "aliases": [
-        "geztalt",
-        "geztålt lab",
-        "geztålt"
-      ]
+      "aliases": ["geztalt", "geztålt lab", "geztålt"]
     },
     {
       "id": "baos",

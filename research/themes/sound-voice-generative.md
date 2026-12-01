@@ -3,6 +3,7 @@
 Cross-medium index for sound programming, synthetic voices, generative composition and live systems.
 
 ## Works
+
 - Epäorgaanisten Rakenteiden Kierrätys
 - Lab Announcement 3
 - Geztålt
@@ -17,6 +18,7 @@ Cross-medium index for sound programming, synthetic voices, generative compositi
 - Peredelano Conf / generative systems
 
 ## Conceptual continuity
+
 voice → instruction → algorithm → performance → archive
 
 The same practice moves between recorded sound, live electronics, vocal synthesis, procedural generation and software tooling. Treat these as relations rather than isolated media silos.

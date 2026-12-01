@@ -1,9 +1,11 @@
 # Script architecture
 
 ## core
+
 - `core/site.js` — year, unified status UI, navigation behavior and homepage directory counts.
 
 ## catalog
+
 - `catalog/works.js` — public work manifest + archive filters.
 - `catalog/video.js` — CSV-driven video register.
 - `catalog/record.js` — canonical work record page.
@@ -12,6 +14,7 @@
 - `catalog/search.js` — unified public archive search.
 
 ## Compatibility
+
 - `script_main.js` remains the small site loader.
 - `video_catalog.js` remains a compatibility loader for the older page reference.
 

@@ -1,2 +1,2 @@
 // Compatibility entry point for shared site behavior.
-import('./core/site.js');
+import("./core/site.js");

@@ -1,6 +1,7 @@
 # Site UI / navigation / search audit — 2026-09-23
 
 ## Navigation
+
 All 21 HTML pages now use the same six primary items:
 
 1. INDEX
@@ -13,6 +14,7 @@ All 21 HTML pages now use the same six primary items:
 The path is root-relative for index.html and page-relative inside pgs/. The active state changes by page, but the menu structure does not.
 
 ## Search
+
 The archive now has four complementary search layers:
 
 - pgs/search.html — global search across public works and network entities.
@@ -23,15 +25,18 @@ The archive now has four complementary search layers:
 The network filtering bug was caused by .is-hidden being scoped only to archive rows. It is now a shared rule used by all dynamic lists.
 
 ## Canonical routing
+
 - Work -> record.html?id=WORK_ID
 - Non-work relationship -> network.html?focus=ENTITY_ID
 - Global entity result -> canonical work record or network focus
 - YouTube remains a source register; motion.html is the canonical motion directory.
 
 ## Work records
+
 Every public manifest entry already has a description, medium and year.
 
 Record pages now expose:
+
 - preview image when mapped
 - short description
 - year and verification status
@@ -44,9 +49,11 @@ Record pages now expose:
 The expansion guidance is intentionally data-driven so a sparse entry can be expanded later without changing the page template.
 
 ## System status
+
 data/site_status.json is the single current snapshot used by the interface.
 
 Current values:
+
 - 156 total records
 - 151 public / 5 private
 - 170 relations
@@ -60,7 +67,9 @@ Current values:
 - 156 dossiers / 16 recovered external links
 
 ## Scope boundary
+
 PARAZIT and the Oleg Ustinov website are retained only in data/client_orders.json and repository provenance. They are excluded from:
+
 - public work records
 - art-practice source registry
 - relationship graph
@@ -68,6 +77,7 @@ PARAZIT and the Oleg Ustinov website are retained only in data/client_orders.jso
 Oleg Ustinov the collaborator remains where documented through actual shared projects; the private client website itself is not treated as an art-practice source.
 
 ## Remaining content work
+
 The current structural/UI layer is coherent enough to support the next archive pass. The main remaining weakness is depth rather than navigation:
 
 - 47 YouTube rows still need manual canonical normalization.

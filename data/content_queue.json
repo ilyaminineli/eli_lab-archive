@@ -267,10 +267,7 @@
       "descriptionLength": 95,
       "videoSourceCount": 2,
       "mediaSelected": 0,
-      "missingSections": [
-        "publications",
-        "archival_notes"
-      ]
+      "missingSections": ["publications", "archival_notes"]
     },
     {
       "id": "trurly-fierndship",
@@ -460,10 +457,7 @@
       "descriptionLength": 70,
       "videoSourceCount": 9,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "archival_notes"
-      ]
+      "missingSections": ["exhibitions", "archival_notes"]
     },
     {
       "id": "pjesma-pro-ljubov",
@@ -545,11 +539,7 @@
       "descriptionLength": 64,
       "videoSourceCount": 6,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "archival_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "archival_notes"]
     },
     {
       "id": "aint-no-sunshine",
@@ -577,11 +567,7 @@
       "descriptionLength": 39,
       "videoSourceCount": 5,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "archival_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "archival_notes"]
     },
     {
       "id": "someones-voice",
@@ -606,11 +592,7 @@
       "descriptionLength": 129,
       "videoSourceCount": 5,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "technical_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "technical_notes"]
     },
     {
       "id": "childs-sky",
@@ -620,11 +602,7 @@
       "descriptionLength": 126,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "technical_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "technical_notes"]
     },
     {
       "id": "six-yokai",
@@ -634,11 +612,7 @@
       "descriptionLength": 84,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "technical_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "technical_notes"]
     },
     {
       "id": "mountain-remembers",
@@ -648,10 +622,7 @@
       "descriptionLength": 140,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "publications",
-        "technical_notes"
-      ]
+      "missingSections": ["publications", "technical_notes"]
     },
     {
       "id": "desolation-odissey",
@@ -2578,10 +2549,7 @@
       "descriptionLength": 312,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications"
-      ]
+      "missingSections": ["exhibitions", "publications"]
     },
     {
       "id": "kuleshov-effect",
@@ -2591,10 +2559,7 @@
       "descriptionLength": 306,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "publications",
-        "technical_notes"
-      ]
+      "missingSections": ["publications", "technical_notes"]
     },
     {
       "id": "ewp-project",
@@ -2604,10 +2569,7 @@
       "descriptionLength": 251,
       "videoSourceCount": 1,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications"
-      ]
+      "missingSections": ["exhibitions", "publications"]
     },
     {
       "id": "iirai",
@@ -2617,11 +2579,7 @@
       "descriptionLength": 211,
       "videoSourceCount": 0,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications",
-        "archival_notes"
-      ]
+      "missingSections": ["exhibitions", "publications", "archival_notes"]
     },
     {
       "id": "jihanki",
@@ -2631,9 +2589,7 @@
       "descriptionLength": 286,
       "videoSourceCount": 0,
       "mediaSelected": 0,
-      "missingSections": [
-        "publications"
-      ]
+      "missingSections": ["publications"]
     },
     {
       "id": "eugene",
@@ -2643,10 +2599,7 @@
       "descriptionLength": 284,
       "videoSourceCount": 0,
       "mediaSelected": 0,
-      "missingSections": [
-        "exhibitions",
-        "publications"
-      ]
+      "missingSections": ["exhibitions", "publications"]
     }
   ]
 }
