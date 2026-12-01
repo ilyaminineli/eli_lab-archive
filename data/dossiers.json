@@ -842,7 +842,7 @@
     "jihanki": {
       "work_id": "jihanki",
       "title": "JIHANKI",
-      "summary": "Web-based interactive archive presented as a Japanese vending machine interface, combining texts, sounds, photographs, scripts and project documentation. It grew from the SAIKONEON / Lake Saiko field experience in Japan and treats the vending machine as the archive's interaction model.",
+      "summary": "Interactive memory archive presented through a Japanese vending machine. Eight physical selectors open photographs, video, music, sound, UTAU, documents, notes and performances; search, chronology and a memory map provide other ways to browse. The project began during a July 2026 stay at SAIKONEON near Lake Saiko, Yamanashi, Japan.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/jihanki/",
@@ -1500,7 +1500,7 @@
     "afraid-of-happiness": {
       "work_id": "afraid-of-happiness",
       "title": "しあわせがこわい / I'm Afraid of Happiness",
-      "summary": "Original UTAU release featuring Eugene.",
+      "summary": "Original UTAU song featuring Eugene. Its source description places the song in the Forest of White Bells and names recurring images of fox footprints, bells, birds, red fruit and moonlight.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/afraid-of-happiness/",
