@@ -404,7 +404,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       escapeHTML(work.title) +
       "</h1>" +
       '<p class="record-description">' +
-      escapeHTML(work.description || "No description in current manifest.") +
+      escapeHTML(work.description || "No description is recorded for this work.") +
       "</p>" +
       '</div><div class="record-plate">' +
       "<span>YEAR</span><strong>" +
@@ -434,11 +434,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       "</dl></section>" +
       '<section class="record-panel"><div class="panel-title">CREDITS / ROLES</div><div class="record-credits">' +
       (creditHTML ||
-        '<p class="small-note">No explicit role credits recorded for this work.</p>') +
+        '<p class="small-note">No role credits are recorded for this work.</p>') +
       "</div></section>" +
       '<section class="record-panel"><div class="panel-title">NETWORK / RELATIONS</div><div class="record-relations">' +
       (relationRows ||
-        '<p class="small-note">NO EXPLICIT NETWORK RELATIONS RECORDED.</p>') +
+        '<p class="small-note">NO WORK RELATIONS ARE RECORDED.</p>') +
       "</div></section>" +
       "</div>" +
       '<section class="record-panel record-video-context"><div class="panel-title">VIDEO / SOURCE CONTEXT</div>' +
@@ -448,7 +448,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       escapeHTML(String(videoDescriptions.length)) +
       " contain descriptive context.</p>" +
       (sourceVideoHTML ||
-        '<p class="small-note">NO VIDEO SOURCE ROWS ARE CURRENTLY MAPPED.</p>') +
+        '<p class="small-note">NO VIDEO SOURCES ARE LINKED TO THIS WORK.</p>') +
       "</section>" +
       (relatedWorkHTML
         ? '<section class="record-panel record-related"><div class="panel-title">RELATED WORKS</div><div class="related-work-list">' +
@@ -485,7 +485,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       " OPEN</strong></div>" +
       "</div>" +
       (detailHTML ||
-        '<p class="small-note dossier-empty">Detailed process notes are not entered yet. The structured dossier is ready for them.</p>') +
+        '<p class="small-note dossier-empty">No process notes have been added to this record.</p>') +
       "</section>" +
       (linkedVideos.length
         ? '<section class="record-panel record-linked-videos"><div class="panel-title">SOURCE LINKS / RELATED VIDEOS</div>' +
