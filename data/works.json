@@ -243,7 +243,7 @@
       "medium": ["interactive", "software"],
       "context": ["archive", "research", "fieldwork"],
       "status": "confirmed",
-      "description": "Web-based interactive archive presented as a Japanese vending machine interface, combining texts, sounds, photographs, scripts and project documentation. It grew from the SAIKONEON / Lake Saiko field experience in Japan and treats the vending machine as the archive's interaction model.",
+      "description": "Interactive memory archive presented through a Japanese vending machine. Eight physical selectors open photographs, video, music, sound, UTAU, documents, notes and performances; search, chronology and a memory map provide other ways to browse. The project began during a July 2026 stay at SAIKONEON near Lake Saiko, Yamanashi, Japan.",
       "sources": ["https://github.com/ilyaminineli/jihanki-site"],
       "thumbnail": "https://raw.githubusercontent.com/ilyaminineli/jihanki-site/main/assets/jihanki.png",
       "external_sources": ["https://github.com/ilyaminineli/jihanki-site"],
@@ -428,7 +428,7 @@
       "medium": ["audio", "video", "vocal"],
       "context": ["personal work", "release"],
       "status": "confirmed",
-      "description": "Original UTAU release featuring Eugene.",
+      "description": "Original UTAU song featuring Eugene. Its source description places the song in the Forest of White Bells and names recurring images of fox footprints, bells, birds, red fruit and moonlight.",
       "sources": ["https://www.youtube.com/watch?v=K9z59T5WcG0"],
       "related_works": ["eugene"],
       "video_source_ids": [
