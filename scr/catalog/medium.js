@@ -208,7 +208,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             );
           })
           .join("") ||
-        '<p class="small-note">NO PUBLIC RECORDS IN THIS DIRECTORY.</p>';
+        '<p class="small-note">NO PUBLIC WORKS ARE LISTED HERE.</p>';
 
       catalog.querySelectorAll(".archive-work--dynamic").forEach((card) => {
         const workId = card.id;
@@ -267,7 +267,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     console.error(error);
     catalogs.forEach((catalog) => {
       catalog.innerHTML =
-        '<p class="small-note" style="padding:1rem">DIRECTORY COULD NOT BE READ.</p>';
+        '<p class="small-note" style="padding:1rem">DIRECTORY DATA COULD NOT BE LOADED.</p>';
     });
   }
 });
