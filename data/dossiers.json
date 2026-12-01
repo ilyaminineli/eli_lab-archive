@@ -6,7 +6,7 @@
     "ewp-project": {
       "work_id": "ewp-project",
       "title": "EWP Project",
-      "summary": "CGI abstract animation about a demon in human form returning to his hometown. The 2023 short combines abstract imagery with themes of alienation, identity and generational disconnect, with Ilya Minin (Eli) as director and a documented production crew.",
+      "summary": "CGI animated short about a demon in human form returning to his hometown. Ilya Minin (Eli) directed and wrote the 2023 film; a 10-minute Festival Cut was published online in 2026.",
       "year": "2023",
       "status": "confirmed",
       "media_dir": "media/works/ewp-project/",
@@ -203,7 +203,7 @@
     "the-last-day-of-kasane-teto": {
       "work_id": "the-last-day-of-kasane-teto",
       "title": "The Last Day of Kasane Teto",
-      "summary": "Animated work featuring Kasane Teto.",
+      "summary": "Experimental animated short featuring Kasane Teto. Ilya Minin (Eli) is credited with animation and music-video direction.",
       "year": "2025",
       "status": "documented",
       "media_dir": "media/works/the-last-day-of-kasane-teto/",
@@ -537,7 +537,7 @@
     "eugene": {
       "work_id": "eugene",
       "title": "友人 / Eugene",
-      "summary": "Japanese CVVC UTAU / OpenUtau voicebank by Ilya Minin (Eli), designed around a warm, intimate tone with a slightly uncanny edge. The released bank uses three recorded pitches and is documented for expressive Japanese singing, especially dark pop, industrial and experimental material.",
+      "summary": "Japanese CVVC voicebank for UTAU and OpenUtau by Ilya Minin (Eli). The repository preserves the original 友人 recording and 友人RE, a separate second-generation recording with additional phonetic, breath, vocal-fry and expressive samples.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/eugene/",
@@ -566,16 +566,14 @@
         }
       ],
       "process": [
-        "Japanese CVVC voicebank built from preserved recordings, reconstructed phonemes and post-production.",
-        "Designed for UTAU / OpenUtau singing with a warm, intimate tone and a slightly uncanny edge.",
-        "Official documentation keeps technical specifications, usage, character and media history together."
+        "The repository preserves the original 友人 release and 友人RE as separate recordings of the same character.",
+        "The RE generation adds phonetic material, breath, vocal fry and other expressive samples."
       ],
       "materials": [
-        "CVVC recordings",
-        "C3 / G3 / C4 pitch set",
-        "character artwork",
-        "OTO / phoneme configuration",
-        "UTAU / OpenUtau"
+        "Original 友人 Japanese CVVC recording",
+        "友人RE v2.0 recording",
+        "UTAU / OpenUtau",
+        "Breath, vocal-fry and expressive phonetic samples"
       ],
       "chronology": [
         {
@@ -586,9 +584,8 @@
       "exhibitions": [],
       "publications": [],
       "technical_notes": [
-        "Recommended engine setup: TIPS; Moresampler, WORLDLINE-R and wavtool4vcv are also documented.",
-        "Optimum BPM: 70–120.",
-        "Genres documented: dark pop / industrial / experimental."
+        "The original voicebank has three documented subbanks.",
+        "友人RE v2.0 was released on 05 October 2026 with 44.1 kHz / 16-bit samples."
       ],
       "selected_images": [],
       "archival_notes": [
@@ -1035,7 +1032,7 @@
     "videodrome": {
       "work_id": "videodrome",
       "title": "VIDEODROME screening trace",
-      "summary": "External exhibition/screening trace listing The Last Day of Kasane Teto.",
+      "summary": "Screening record listing The Last Day of Kasane Teto.",
       "year": "2026",
       "status": "documented",
       "media_dir": "media/works/videodrome/",
@@ -1203,7 +1200,7 @@
     "mountain-remembers": {
       "work_id": "mountain-remembers",
       "title": "山は覚えている / The Mountain Remembers",
-      "summary": "Experimental audiovisual work built from a Fuji-area journey, field recordings, memory and folklore; uses Akane Iirai, Eugene and Takismana.",
+      "summary": "Experimental audiovisual work assembled from video and field recordings made during a journey through Mount Fuji, the Fuji Five Lakes, Aokigahara and Lake Saiko. Vocals use Akane Iirai, Eugene and Takismana.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/mountain-remembers/",
@@ -1237,9 +1234,9 @@
         }
       ],
       "process": [
-        "Constructed from an actual Fuji-area journey, field recordings and fragments of memory rather than as a conventional travel documentary.",
-        "Roads, forests, shrines, tunnels, lakes, vending machines, voices and mechanical sounds are reorganized into an imagined audiovisual landscape.",
-        "UTAU voicebanks are integrated as remembered or returning voices within the landscape."
+        "Video footage and field recordings come from a journey through Mount Fuji, the Fuji Five Lakes, Aokigahara and Lake Saiko.",
+        "The edit combines roads, forests, shrines, tunnels, lakes, vending machines, voices and mechanical sounds.",
+        "UTAU vocals: Akane Iirai, Eugene and Takismana."
       ],
       "materials": [
         "field recordings",
@@ -1282,7 +1279,7 @@
     "six-yokai": {
       "work_id": "six-yokai",
       "title": "富士山六大妖怪 / Six Yokai of Mount Fuji",
-      "summary": "Fictional folkloric video archive created in Japan as part of the Saikoneon project.",
+      "summary": "Fictional yokai documentary made in Japan as part of the SAIKONEON project. It presents six invented creatures around the foothills of Mount Fuji in the style of Japanese folklore broadcasts and educational television.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/six-yokai/",
@@ -1339,7 +1336,7 @@
     "in-her-20s": {
       "work_id": "in-her-20s",
       "title": "二十歳 / In Her 20-s",
-      "summary": "Original UTAU audiovisual work featuring Akane Iirai, built from hospital, ambulance, moon, medication and disappearance imagery.",
+      "summary": "Original UTAU song and video featuring Akane Iirai. The montage uses hospital and ambulance imagery, two moons, medication, red-throat imagery and fragmented voices.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/in-her-20s/",
@@ -1355,9 +1352,9 @@
       ],
       "credits": [],
       "process": [
-        "Original UTAU audiovisual work built from fragmented memory rather than linear narrative.",
-        "Hospital, ambulance, moons, medication, red-throat imagery, silence and disappearance are assembled into a shifting psychological landscape.",
-        "Akane Iirai carries the vocal performance."
+        "The video is assembled as a non-linear montage rather than a chronological story.",
+        "Recurring images include hospitals, ambulances, two moons, medication, red-throat imagery, silence and fragmented voices.",
+        "Vocals: Akane Iirai."
       ],
       "materials": [
         "UTAU vocal",
@@ -1404,7 +1401,7 @@
     "childs-sky": {
       "work_id": "childs-sky",
       "title": "子供の空 / Child's Sky",
-      "summary": "Original UTAU audiovisual work featuring Kasane Teto and Akane Iirai, using fragmented childhood memory and surreal landscape.",
+      "summary": "Original UTAU song and video featuring Kasane Teto and Akane Iirai. Its video includes images of wind, fire, butterflies, abandoned paths and a white trunk rising from a river.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/childs-sky/",
@@ -1573,7 +1570,7 @@
     "fighting-postmodernism": {
       "work_id": "fighting-postmodernism",
       "title": "Fighting Postmodernism",
-      "summary": "Surreal audiovisual retrospective built around an eli_lab project about searching for meaning within chaos. The main 1:42 version combines music, aerial perspectives, descent and liminal spaces and was published with a set of short anniversary cuts dedicated to Basil Ivanov.",
+      "summary": "A 1:42 audiovisual retrospective tracing the development of an eli_lab project about finding meaning in chaos. Five short anniversary edits dedicated to Basil Ivanov were published alongside it on 15 March 2026.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/fighting-postmodernism/",
@@ -1612,7 +1609,7 @@
     "kagome-kagome": {
       "work_id": "kagome-kagome",
       "title": "かごめかごめ / Kagome Kagome",
-      "summary": "UTAU / experimental music work connected to the Iirai voicebank.",
+      "summary": "Experimental UTAU arrangement of the traditional Japanese children's game song, performed by Iirai. The track began as a technical demonstration of the voicebank and was retuned with Eikton.",
       "year": "2025",
       "status": "confirmed",
       "media_dir": "media/works/kagome-kagome/",
@@ -1840,7 +1837,7 @@
     "pjesma-pro-ljubov": {
       "work_id": "pjesma-pro-ljubov",
       "title": "Pjesma pro Ljubov",
-      "summary": "Experimental music video using mixed-media collage, cutting, Dada techniques and Gestalt associations.",
+      "summary": "Experimental geztålt music video made with mixed-media collage, cut-up editing, Dada techniques and Gestalt associations. The published source lists Medžuslovjansky (Interslavic) as the language and experimental/hyperpop as genres.",
       "year": "2025",
       "status": "confirmed",
       "media_dir": "media/works/pjesma-pro-ljubov/",
@@ -1849,8 +1846,16 @@
       "external_sources": [],
       "video_source_ids": ["ckv0rXGN2L0"],
       "credits": [],
-      "process": [],
-      "materials": [],
+      "process": [
+        "The video combines mixed-media collage, cut-up editing, Dada techniques and Gestalt associations.",
+        "The published source lists Medžuslovjansky (Interslavic) as the language and experimental/hyperpop as genres."
+      ],
+      "materials": [
+        "Mixed-media collage",
+        "Cut-up editing",
+        "Dada techniques",
+        "Gestalt associations"
+      ],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
@@ -2049,7 +2054,7 @@
     "muyskaya-depressiya": {
       "work_id": "muyskaya-depressiya",
       "title": "Мужская депрессия / Male Depression",
-      "summary": "Video art by Ilya Minin (Eli) and sasha e b about emotional isolation and loss of connection.",
+      "summary": "2022 video-art work by Ilya Minin (Eli) and sasha e b. It contrasts colour and black-and-white imagery; sasha e b made the audio and Minin the video.",
       "year": "2022",
       "status": "confirmed",
       "media_dir": "media/works/muyskaya-depressiya/",
@@ -2058,8 +2063,15 @@
       "external_sources": [],
       "video_source_ids": ["RgT3XGULiKA"],
       "credits": [],
-      "process": [],
-      "materials": [],
+      "process": [
+        "Video by Ilya Minin (Eli); audio by sasha e b.",
+        "The image alternates between colour and black-and-white footage."
+      ],
+      "materials": [
+        "Colour footage",
+        "Black-and-white footage",
+        "Audio by sasha e b"
+      ],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
@@ -2089,7 +2101,7 @@
     "greater-than-lesser": {
       "work_id": "greater-than-lesser",
       "title": "Greater Than Lesser",
-      "summary": "Experimental video art exploring perception, feeling and the relationship between seeing less and loving less.",
+      "summary": "Experimental video art built around the phrase “to see less is to love less.” It uses minimalist imagery to connect visual perception with feeling.",
       "year": "2024",
       "status": "confirmed",
       "media_dir": "media/works/greater-than-lesser/",
@@ -2098,7 +2110,9 @@
       "external_sources": [],
       "video_source_ids": ["UuNT2WaKdqg"],
       "credits": [],
-      "process": [],
+      "process": [
+        "Minimalist imagery is paired with the phrase “to see less is to love less.”"
+      ],
       "materials": [],
       "chronology": [],
       "exhibitions": [],
@@ -2193,7 +2207,7 @@
     "industrial-sanitation": {
       "work_id": "industrial-sanitation",
       "title": "Industrial Sanitation and Occupational Hygiene",
-      "summary": "Mixed collage video using cutting, Dada technique, Gestalt associations and psychological elements.",
+      "summary": "Collage video on industrial sanitation and occupational hygiene. Its source description lists cut-up editing, Dada technique and Gestalt associations.",
       "year": "2022",
       "status": "confirmed",
       "media_dir": "media/works/industrial-sanitation/",
@@ -2202,14 +2216,18 @@
       "external_sources": [],
       "video_source_ids": ["5xEy5C2iNIY"],
       "credits": [],
-      "process": [],
+      "process": [
+        "The source description lists mixed collage, cut-up editing, Dada technique and Gestalt associations."
+      ],
       "materials": [],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
       "technical_notes": [],
       "selected_images": [],
-      "archival_notes": [],
+      "archival_notes": [
+        "The full published description remains available in the linked video source. Its additional sentence about industrial sanitation is generic and does not document further project-specific process."
+      ],
       "questions_to_resolve": [],
       "media_slots": [
         "01-cover.*",
@@ -2219,9 +2237,7 @@
         "05-context-*.*"
       ],
       "source_video_ids": ["5xEy5C2iNIY"],
-      "source_context": [
-        "To see the dynamics and spirituality of industrial sanitation and occupational hygiene, to understand the theme and realize the connection between industrial sanitation and occupational hygiene, watch this video about industrial sanitation and occupational hygiene in the context of art."
-      ],
+      "source_context": [],
       "source_links": [],
       "source_credit_lines": []
     },
@@ -2298,7 +2314,7 @@
     "evocation-turtur": {
       "work_id": "evocation-turtur",
       "title": "Evocation Turtur — The Great Turtle Summoning Ritual",
-      "summary": "Long-form experimental ritual/performance document recorded in Moscow in 2022.",
+      "summary": "Nine-stage experimental ritual/performance recorded in Moscow on 28 July 2022. Julia Baranyuk, Ilya Minin (Eli) and Ekaterina Vlasova are credited as performers; the work centres on a summoning of the Great Turtle.",
       "year": "2022",
       "status": "confirmed",
       "media_dir": "media/works/evocation-turtur/",
@@ -2307,8 +2323,17 @@
       "external_sources": [],
       "video_source_ids": ["4Z-8Cek0qP4"],
       "credits": [],
-      "process": [],
-      "materials": [],
+      "process": [
+        "A nine-stage ritual calls on the Great Turtle.",
+        "The source credits Julia Baranyuk, Ilya Minin (Eli) and Ekaterina Vlasova as performers; music, dance, spoken invocation and visual effects are part of the performance."
+      ],
+      "materials": [
+        "Music",
+        "Dance",
+        "Spoken invocation",
+        "Visual effects",
+        "Performance video"
+      ],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
@@ -2334,7 +2359,7 @@
     "who-is-vova-lilo": {
       "work_id": "who-is-vova-lilo",
       "title": "Who is Vova Lilo? The Myth of a Man",
-      "summary": "Mockumentary investigating a mysterious figure in the Saint Petersburg underground.",
+      "summary": "Mockumentary about Vova Lilo, a figure of the St. Petersburg underground known through stories and testimonies. It follows details such as a mushroom wife and an avoska bag of potatoes, but does not establish whether Lilo exists.",
       "year": "2022",
       "status": "confirmed",
       "media_dir": "media/works/who-is-vova-lilo/",
@@ -2878,7 +2903,7 @@
     "aint-no-sunshine": {
       "work_id": "aint-no-sunshine",
       "title": "Ain't No Sunshine",
-      "summary": "Bill Withers cover / experimental music video with Kasane Teto, published in the current 2026 archive.",
+      "summary": "Bill Withers cover arranged by Ilya Minin (Eli), with Kasane Teto on vocals and an accompanying experimental music video.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/aint-no-sunshine/",
@@ -4512,7 +4537,7 @@
     "daly-syndrome": {
       "work_id": "daly-syndrome",
       "title": "Daly Syndrome",
-      "summary": "Long-form animated psychological-horror film in development. Tobias encounters an audiovirus that destabilizes sound, memory, perception and reality.",
+      "summary": "Full-length animated psychological-horror film in development. It follows Tobias after he encounters an audiovirus known as Daly Syndrome; the screenplay moves between domestic and public spaces, dream sequences and glitch states.",
       "year": "2019–present",
       "status": "confirmed",
       "media_dir": "media/works/daly-syndrome/",
@@ -4542,8 +4567,16 @@
           "relation": "co-created-with"
         }
       ],
-      "process": [],
-      "materials": [],
+      "process": [
+        "The screenplay contains 56 scene blocks, moving between domestic rooms, public spaces, dreamscapes and glitch states.",
+        "The story follows Tobias after an encounter with the audiovirus; recurring figures include the Mask and the Friend."
+      ],
+      "materials": [
+        "56-scene working screenplay",
+        "3D character and location assets",
+        "Blender scenes and production tools",
+        "Dream and glitch environments"
+      ],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
@@ -5661,7 +5694,7 @@
     "who-is-eli": {
       "work_id": "who-is-eli",
       "title": "WHO IS ELI?",
-      "summary": "Experimental animated film about memory, reconstruction, identity and an archive that interprets difference as damage.",
+      "summary": "Short experimental psychological-horror film in pre-production. Eli enters an abandoned apartment, finds a room marked with his name and discovers a hole that restores damaged objects before it begins reconstructing him. The film combines 3D environments with 2D cutout characters and archival imagery.",
       "year": "2026",
       "status": "private",
       "media_dir": "media/works/who-is-eli/",
@@ -5676,8 +5709,18 @@
           "relation": "related-to"
         }
       ],
-      "process": [],
-      "materials": [],
+      "process": [
+        "The film combines 3D environments with 2D cutout characters and props.",
+        "Photographs, diagrams, archive screens and composited material are part of the visual method.",
+        "The Hole first restores damaged objects, then begins classifying and reconstructing Eli."
+      ],
+      "materials": [
+        "3D environments",
+        "2D cutout characters and props",
+        "Photographs and diagrams",
+        "Archive screens",
+        "Composited material"
+      ],
       "chronology": [],
       "exhibitions": [],
       "publications": [],
@@ -5959,7 +6002,7 @@
     "teto-2026-manifesto": {
       "work_id": "teto-2026-manifesto",
       "title": "Kasane Teto's 2026 Manifesto",
-      "summary": "Surreal satirical New Year's address spoken through the character of Kasane Teto. The piece uses the language of fandom, internet communities, AI debates and fictional manifesto rhetoric to construct a deliberately unstable audiovisual speech.",
+      "summary": "Satirical New Year's address delivered in Kasane Teto's voice. Framed as a fictional political speech, it looks back on 2025 and addresses UTAU, vocal synthesis and online communities.",
       "year": "2026",
       "status": "confirmed",
       "media_dir": "media/works/teto-2026-manifesto/",
@@ -5974,7 +6017,10 @@
           "relation": "features"
         }
       ],
-      "process": [],
+      "process": [
+        "The address is presented as a fictional political speech in Kasane Teto's voice.",
+        "Its chapters move from a review of 2025 to AI and vocal-synthesis progress, online communities and a call for 2026."
+      ],
       "materials": [],
       "chronology": [],
       "exhibitions": [],
@@ -6001,7 +6047,7 @@
     "kuleshov-effect": {
       "work_id": "kuleshov-effect",
       "title": "Эффект Кулешовой / Kuleshov Effect",
-      "summary": "Video-art collaboration with Varvara Kuleshova, built around hard montage, mnemonic imagery, dream logic and the changing perception of a central character. The video was made at Fund SFERA during Kuleshova's exhibition about dichotomous thinking, dissonance and fluctuations of the inner world of artists.",
+      "summary": "Video-art collaboration by Varvara Kuleshova and Ilya Minin, filmed at Fund SFERA during Kuleshova's exhibition on dichotomous thinking and dissonance. The video uses hard montage and visual and spoken hallucinations.",
       "year": "2022",
       "status": "confirmed",
       "media_dir": "media/works/kuleshov-effect/",
@@ -6022,9 +6068,9 @@
         }
       ],
       "process": [
-        "Video-art collaboration with Varvara Kuleshova using hard montage and mnemonic imagery to alter the viewer's perception of the central figure.",
-        "The work combines visual and verbal hallucination, dreams and a continuous flow of remembered information.",
-        "Recorded at Fund SFERA during Kuleshova's exhibition about dichotomous thinking, dissonance and fluctuations of the inner world of artists."
+        "Video-art collaboration by Varvara Kuleshova and Ilya Minin.",
+        "Hard montage combines visual and spoken hallucinations with dream imagery.",
+        "Filmed at Fund SFERA during Kuleshova's exhibition on dichotomous thinking and dissonance."
       ],
       "materials": [
         "video footage",
@@ -6066,7 +6112,7 @@
     "linearna-zaležnost": {
       "work_id": "linearna-zaležnost",
       "title": "linearna zaležnosť",
-      "summary": "Experimental sound-art / music-video work presented under the title linearna zaležnosť. Its description frames linear dependency as the controlled progression and interplay of sound elements, with Ivan Netkachev credited as model.",
+      "summary": "Experimental music video by Ilya Minin (Eli), released in 2024. Ivan Netkachev is credited as the model.",
       "year": "2024",
       "status": "documented",
       "media_dir": "media/works/linearna-zaležnost/",
@@ -6088,7 +6134,9 @@
       "publications": [],
       "technical_notes": [],
       "selected_images": [],
-      "archival_notes": [],
+      "archival_notes": [
+        "The full published description remains available in the linked video source. Its general explanation of linear dependency does not provide work-specific details about this recording."
+      ],
       "questions_to_resolve": [],
       "media_slots": [
         "01-cover.*",
@@ -6098,16 +6146,14 @@
         "05-context-*.*"
       ],
       "source_video_ids": ["wvOA4AV6ytU"],
-      "source_context": [
-        "Linear dependency in sound art refers to the relationship between different sound elements that create a coherent and harmonious composition. \nIt involves the arrangement of sounds in a structured and logical manner, where each sound contributes to the overall narrative or emotional impact of the piece. \nUnderstanding the concept of linear dependency allows sound artists to craft immersive experiences by controlling the progression, development, and interplay of sounds to convey a specific message or evoke particular feelings within the listener. \nMastering linear dependency in sound art can lead to more impactful and resonant sonic creations."
-      ],
+      "source_context": [],
       "source_links": [],
       "source_credit_lines": []
     },
     "serval-man": {
       "work_id": "serval-man",
       "title": "Serval Man",
-      "summary": "Short experimental reel featuring Serval Sirius, edited by Ilya Minin (Eli). The video uses the biological image of the serval and the fictionalized world around geztålt as a compact character / visual study.",
+      "summary": "Short reel featuring Serval Sirius, edited by Ilya Minin (Eli).",
       "year": "2024",
       "status": "documented",
       "media_dir": "media/works/serval-man/",
@@ -6142,7 +6188,7 @@
     "trurly-fierndship": {
       "work_id": "trurly-fierndship",
       "title": "Trurly Fierndship",
-      "summary": "Experimental geztålt-era video work using friendship as a subject: companionship, misunderstanding, disagreement, laughter and tears are treated as contradictory parts of shared human relationships.",
+      "summary": "2022 geztålt official music video on friendship and the misunderstandings that come with it.",
       "year": "2022",
       "status": "documented",
       "media_dir": "media/works/trurly-fierndship/",
