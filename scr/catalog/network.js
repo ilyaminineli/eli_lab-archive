@@ -348,7 +348,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       Array.from(grouped.entries())
         .map(([workId, edges]) => renderCard(entityMap.get(workId).work, edges))
         .join("") ||
-      '<p class="small-note">NO PUBLIC RELATIONSHIPS IN CURRENT ARCHIVE.</p>';
+      '<p class="small-note">NO PUBLIC WORK RELATIONS ARE RECORDED.</p>';
 
     const params = new URLSearchParams(location.search);
     const queryParam = params.get("q") || "";
@@ -390,6 +390,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   } catch (error) {
     if (count) count.textContent = "SOURCE ERROR";
     list.innerHTML =
-      '<p class="small-note">RELATION DATA COULD NOT BE READ.</p>';
+      '<p class="small-note">RELATION DATA COULD NOT BE LOADED.</p>';
   }
 });
