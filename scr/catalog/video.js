@@ -201,13 +201,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 "</span></div>" +
                 "<p>" +
                 (cleanDescription(item.description) ||
-                  "No description supplied in source export.") +
+                  "No description in the source export.") +
                 "</p></div>" +
                 "</div></details>"
               );
             })
             .join("") ||
-          '<p class="small-note" style="padding:1rem">No matching source rows.</p>';
+          '<p class="small-note" style="padding:1rem">No source rows match this search.</p>';
       };
 
       const writeUrl = () => {
