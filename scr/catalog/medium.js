@@ -33,12 +33,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   };
 
   try {
-    const [workResponse, relationResponse, videoResponse] = await Promise.all([
-      fetch("../data/works.json"),
-      fetch("../data/relations.json"),
-      fetch("../data/video_context.json"),
-      fetch("../data/dossiers.json"),
-    ]);
+    const [workResponse, relationResponse, videoResponse, dossierResponse] =
+      await Promise.all([
+        fetch("../data/works.json"),
+        fetch("../data/relations.json"),
+        fetch("../data/video_context.json"),
+        fetch("../data/dossiers.json"),
+      ]);
     if (!workResponse.ok) throw new Error("WORK DATABASE UNAVAILABLE.");
 
     const manifest = await workResponse.json();
