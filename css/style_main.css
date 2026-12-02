@@ -5303,3 +5303,9 @@ a[href$="media.html"],
 .record-hero-media--empty em {
   color: #c2d1ca;
 }
+
+
+/* People index filter labels on the light control rail must meet AA contrast. */
+.people-controls .terminal-field {
+  color: #202c28;
+}
