@@ -62,12 +62,22 @@ document.addEventListener("DOMContentLoaded", async () => {
       items: [],
     };
 
-    const recordDescriptionSource = String(work.description || "A project record in the eli_lab digital archive.").replace(/\s+/g, " ").trim();
-    const recordDescription = recordDescriptionSource.length > 160
-      ? recordDescriptionSource.slice(0, 157).replace(/\s+\S*$/, "").trimEnd() + "…"
-      : recordDescriptionSource;
+    const recordDescriptionSource = String(
+      work.description || "A project record in the eli_lab digital archive.",
+    )
+      .replace(/\s+/g, " ")
+      .trim();
+    const recordDescription =
+      recordDescriptionSource.length > 160
+        ? recordDescriptionSource
+            .slice(0, 157)
+            .replace(/\s+\S*$/, "")
+            .trimEnd() + "…"
+        : recordDescriptionSource;
     const recordTitle = String(work.title || "Work record").trim();
-    const recordUrl = "https://ilyaminineli.github.io/eli_lab-archive/pgs/record.html?id=" + encodeURIComponent(work.id);
+    const recordUrl =
+      "https://ilyaminineli.github.io/eli_lab-archive/pgs/record.html?id=" +
+      encodeURIComponent(work.id);
     const setMeta = (selector, attribute, value) => {
       const element = document.head.querySelector(selector);
       if (element) element.setAttribute(attribute, value);
@@ -87,19 +97,25 @@ document.addEventListener("DOMContentLoaded", async () => {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "@id": recordUrl + "#work",
-      "name": recordTitle,
-      "description": recordDescription,
-      "url": recordUrl,
-      "dateCreated": /^\d{4}$/.test(String(work.year || "")) ? String(work.year) : undefined,
-      "creator": {
+      name: recordTitle,
+      description: recordDescription,
+      url: recordUrl,
+      dateCreated: /^\d{4}$/.test(String(work.year || ""))
+        ? String(work.year)
+        : undefined,
+      creator: {
         "@type": "Person",
-        "name": "Ilya Minin",
-        "alternateName": "Eli"
+        name: "Ilya Minin",
+        alternateName: "Eli",
       },
-      "genre": (work.medium || []).map((medium) => String(medium))
+      genre: (work.medium || []).map((medium) => String(medium)),
     };
-    Object.keys(jsonLd).forEach((key) => jsonLd[key] === undefined && delete jsonLd[key]);
-    let structuredData = document.head.querySelector('script[type="application/ld+json"][data-record-schema]');
+    Object.keys(jsonLd).forEach(
+      (key) => jsonLd[key] === undefined && delete jsonLd[key],
+    );
+    let structuredData = document.head.querySelector(
+      'script[type="application/ld+json"][data-record-schema]',
+    );
     if (!structuredData) {
       structuredData = document.createElement("script");
       structuredData.type = "application/ld+json";
@@ -448,7 +464,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       escapeHTML(work.title) +
       "</h1>" +
       '<p class="record-description">' +
-      escapeHTML(work.description || "No description is recorded for this work.") +
+      escapeHTML(
+        work.description || "No description is recorded for this work.",
+      ) +
       "</p>" +
       '</div><div class="record-plate">' +
       "<span>YEAR</span><strong>" +

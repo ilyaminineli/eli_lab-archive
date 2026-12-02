@@ -135,6 +135,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     draw();
   } catch (error) {
     if (count) count.textContent = "SOURCE ERROR";
-    list.innerHTML = '<p class="small-note">MEDIA DATA COULD NOT BE LOADED.</p>';
+    list.innerHTML =
+      '<p class="small-note">MEDIA DATA COULD NOT BE LOADED.</p>';
   }
 });

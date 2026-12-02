@@ -5040,7 +5040,6 @@ body::after {
   }
 }
 
-
 /* Accessibility and long-form reading refinements */
 :focus-visible {
   outline: 3px solid #d49a4e;
@@ -5056,7 +5055,9 @@ body::after {
   color: #1c2221;
   background: #f7f3e9;
   border: 2px solid #b7462f;
-  font: 600 0.8rem/1.2 "DM Mono", monospace;
+  font:
+    600 0.8rem/1.2 "DM Mono",
+    monospace;
 }
 .skip-link:focus {
   transform: translateY(0);
@@ -5082,7 +5083,6 @@ body::after {
   }
 }
 
-
 /* Homepage system readout: compact terminal instrument strip */
 .system-readout {
   padding: 0.65rem 0 0.9rem;
@@ -5095,7 +5095,9 @@ body::after {
   justify-content: space-between;
   gap: 0.75rem;
   color: #d2a15c;
-  font: 500 0.55rem/1.2 "DM Mono", monospace;
+  font:
+    500 0.55rem/1.2 "DM Mono",
+    monospace;
   letter-spacing: 0.09em;
 }
 .system-readout-grid {
@@ -5118,12 +5120,16 @@ body::after {
 }
 .system-readout-grid span {
   color: rgba(236, 241, 236, 0.58);
-  font: 500 0.48rem/1.2 "DM Mono", monospace;
+  font:
+    500 0.48rem/1.2 "DM Mono",
+    monospace;
   letter-spacing: 0.07em;
 }
 .system-readout-grid strong {
   color: #eef1ed;
-  font: 500 0.85rem/1.1 "DM Mono", monospace;
+  font:
+    500 0.85rem/1.1 "DM Mono",
+    monospace;
   overflow-wrap: anywhere;
 }
 @media (max-width: 760px) {
@@ -5143,7 +5149,6 @@ body::after {
     padding: 0.48rem;
   }
 }
-
 
 /* WCAG contrast corrections for the terminal and work-record panels.
    The chassis palette is preserved; only small text tones are strengthened. */
@@ -5196,7 +5201,6 @@ body::after {
 .record-sources .small-note {
   color: #46534e;
 }
-
 
 /* Targeted WCAG AA corrections found in the Chromium archive audit. */
 .medium-catalog-kicker {
@@ -5289,7 +5293,6 @@ a[href$="media.html"],
   color: #26332f;
 }
 
-
 /* Final contrast corrections from the second Chromium/axe pass. */
 .video-controls .terminal-field {
   color: #202c28;
@@ -5303,7 +5306,6 @@ a[href$="media.html"],
 .record-hero-media--empty em {
   color: #c2d1ca;
 }
-
 
 /* People index filter labels on the light control rail must meet AA contrast. */
 .people-controls .terminal-field {
