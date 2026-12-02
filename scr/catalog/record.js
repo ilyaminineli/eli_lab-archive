@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       items: [],
     };
 
-    const recordDescription = String(work.description || "A project record in the eli_lab digital archive.").replace(/\\s+/g, " ").trim().slice(0, 300);
+    const recordDescription = String(work.description || "A project record in the eli_lab digital archive.").replace(/\s+/g, " ").trim().slice(0, 300);
     const recordTitle = String(work.title || "Work record").trim();
     const recordUrl = "https://ilyaminineli.github.io/eli_lab-archive/pgs/record.html?id=" + encodeURIComponent(work.id);
     const setMeta = (selector, attribute, value) => {
@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       "name": recordTitle,
       "description": recordDescription,
       "url": recordUrl,
-      "dateCreated": /^\\d{4}$/.test(String(work.year || "")) ? String(work.year) : undefined,
+      "dateCreated": /^\d{4}$/.test(String(work.year || "")) ? String(work.year) : undefined,
       "creator": {
         "@type": "Person",
         "name": "Ilya Minin",
