@@ -5196,3 +5196,95 @@ body::after {
 .record-sources .small-note {
   color: #46534e;
 }
+
+
+/* Targeted WCAG AA corrections found in the Chromium archive audit. */
+.medium-catalog-kicker {
+  color: #c2d1ca;
+}
+.medium-catalog-tools .terminal-field {
+  color: #dfe6e1;
+}
+.medium-catalog-tools .terminal-field input {
+  color: #f7f3e9;
+}
+.archive-work--dynamic .archive-work-meta,
+.archive-work--dynamic .archive-work-description {
+  color: #202c28;
+}
+.catalog-placeholder span {
+  color: #26332f;
+}
+
+/* Archive links remain visually compact but have a usable touch target. */
+a[href$="media.html"],
+.archive-source-strip > a[href$="network.html"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 6px 8px;
+}
+
+/* Collaborator, credit, CV and network index labels. */
+.archive-count,
+#people-count,
+#credit-count,
+#media-count,
+#network-count {
+  color: #202c28;
+}
+.person-id,
+.person-aliases,
+.person-roles,
+.person-meta,
+.person-meta span,
+.person-meta small,
+.person-project > span,
+.person-project > em {
+  color: #26332f;
+}
+.credit-id,
+.credit-kind,
+.credit-row > span {
+  color: #26332f;
+}
+.credit-card a {
+  color: #713b2d;
+}
+.timeline-row > span {
+  color: #26332f;
+}
+.media-index-note > span,
+.media-row-year,
+.media-row-id,
+.media-row-main p:not(.media-row-id),
+.media-row-meta small {
+  color: #26332f;
+}
+.media-index-note a {
+  color: #713b2d;
+}
+.media-row-meta .empty-media {
+  color: #6d3427;
+}
+.network-overview span,
+.network-card-id,
+.network-group h3,
+.network-connection-label {
+  color: #26332f;
+}
+
+/* The work-record dossier uses light instrument panels: keep secondary labels legible. */
+.record-page .panel-title,
+.record-page .record-specs dt,
+.record-page .relation-row > span,
+.record-page .record-media-grid figcaption,
+.record-page .record-media-grid figcaption em,
+.record-page .related-work-link span,
+.record-page .dossier-detail h3,
+.record-page .record-video-context > .small-note,
+.record-page .record-assets > .small-note,
+.record-page .record-sources .small-note,
+.record-page .record-expansion > p {
+  color: #26332f;
+}
