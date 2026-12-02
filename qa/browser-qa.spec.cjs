@@ -123,7 +123,14 @@ test.describe("Archive browser smoke checks", () => {
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
         .analyze();
       findings.push({ route, violations: results.violations.map((v) => ({
-        id: v.id, impact: v.impact, description: v.description, nodes: v.nodes.length,
+        id: v.id,
+        impact: v.impact,
+        description: v.description,
+        nodes: v.nodes.map((node) => ({
+          target: node.target,
+          html: node.html,
+          failureSummary: node.failureSummary,
+        })),
       })) });
     }
     fs.mkdirSync("test-results", { recursive: true });
