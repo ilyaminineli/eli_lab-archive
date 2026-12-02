@@ -5143,3 +5143,56 @@ body::after {
     padding: 0.48rem;
   }
 }
+
+
+/* WCAG contrast corrections for the terminal and work-record panels.
+   The chassis palette is preserved; only small text tones are strengthened. */
+.terminal-copy .eyebrow,
+.terminal-system-note {
+  color: #4b5753;
+}
+.terminal-copy h1 span {
+  color: #4b5d60;
+}
+.terminal-command,
+.terminal-command-search {
+  color: #46534e;
+}
+.archive-current {
+  color: #33413c;
+}
+.record-page .eyebrow,
+.record-description {
+  color: #394641;
+}
+.record-plate span {
+  color: #aab7b0;
+}
+.record-panel .panel-title,
+.record-specs dt,
+.relation-row > span,
+.source-video-row > div:nth-child(2) > p,
+.source-video-details summary,
+.dossier-detail h3 {
+  color: #435049;
+}
+.record-specs .text-link,
+.source-video-open,
+.source-video-link {
+  color: #713b2d;
+}
+.source-video-index,
+.media-slot-list b {
+  color: #713b2d;
+}
+.media-slot-list span,
+.dossier-grid span,
+.coverage-grid span {
+  color: #46534d;
+}
+.coverage-grid .is-missing {
+  color: #6b4035;
+}
+.record-sources .small-note {
+  color: #46534e;
+}
