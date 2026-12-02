@@ -62,7 +62,46 @@ document.addEventListener("DOMContentLoaded", async () => {
       items: [],
     };
 
-    document.title = "eli_lab — " + work.title;
+    const recordDescription = String(work.description || "A project record in the eli_lab digital archive.").replace(/\\s+/g, " ").trim().slice(0, 300);
+    const recordTitle = String(work.title || "Work record").trim();
+    const recordUrl = "https://ilyaminineli.github.io/eli_lab-archive/pgs/record.html?id=" + encodeURIComponent(work.id);
+    const setMeta = (selector, attribute, value) => {
+      const element = document.head.querySelector(selector);
+      if (element) element.setAttribute(attribute, value);
+    };
+    document.title = recordTitle + " — eli_lab Archive";
+    setMeta('meta[name="description"]', "content", recordDescription);
+    setMeta('meta[property="og:title"]', "content", document.title);
+    setMeta('meta[property="og:description"]', "content", recordDescription);
+    setMeta('meta[property="og:url"]', "content", recordUrl);
+    setMeta('meta[name="twitter:title"]', "content", document.title);
+    setMeta('meta[name="twitter:description"]', "content", recordDescription);
+    const canonical = document.head.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute("href", recordUrl);
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": recordUrl + "#work",
+      "name": recordTitle,
+      "description": recordDescription,
+      "url": recordUrl,
+      "dateCreated": /^\\d{4}$/.test(String(work.year || "")) ? String(work.year) : undefined,
+      "creator": {
+        "@type": "Person",
+        "name": "Ilya Minin",
+        "alternateName": "Eli"
+      },
+      "genre": (work.medium || []).map((medium) => String(medium))
+    };
+    Object.keys(jsonLd).forEach((key) => jsonLd[key] === undefined && delete jsonLd[key]);
+    let structuredData = document.head.querySelector('script[type="application/ld+json"][data-record-schema]');
+    if (!structuredData) {
+      structuredData = document.createElement("script");
+      structuredData.type = "application/ld+json";
+      structuredData.setAttribute("data-record-schema", "");
+      document.head.appendChild(structuredData);
+    }
+    structuredData.textContent = JSON.stringify(jsonLd);
 
     const people = Object.fromEntries(
       (relations.people || []).map((item) => [item.id, item]),
