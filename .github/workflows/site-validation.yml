@@ -1,0 +1,78 @@
+name: Archive build, link validation and browser QA
+
+on:
+  push:
+    branches:
+      - main
+      - seo-directory-sitemap-browser-qa-2026-12-02
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-and-browser-qa:
+    name: Build, validate and test archive in Chromium
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build page metadata and manifest-driven sitemap
+        run: npm run build
+
+      - name: Commit generated output on the review branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/seo-directory-sitemap-browser-qa-2026-12-02'
+        run: |
+          git add -- index.html pgs sitemap.xml robots.txt
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "build: generate archive metadata and sitemap [skip ci]"
+            git push
+          fi
+
+      - name: Validate canonicals, internal links and sitemap
+        run: npm run validate
+
+      - name: Install Chromium and axe dependencies
+        run: |
+          npm install --no-save --no-package-lock playwright @axe-core/playwright
+          npx playwright install --with-deps chromium
+
+      - name: Serve built archive preview
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/archive-preview.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/archive-preview.log
+          exit 1
+
+      - name: Run desktop, mobile and axe browser QA
+        env:
+          BASE_URL: http://127.0.0.1:4173/
+          QA_OUTPUT: qa-artifacts
+        run: node scripts/browser-qa.mjs
+
+      - name: Upload screenshots and QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eli-lab-archive-browser-qa
+          path: qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 14

@@ -62,7 +62,10 @@ document.addEventListener("DOMContentLoaded", async () => {
       items: [],
     };
 
-    const recordDescription = String(work.description || "A project record in the eli_lab digital archive.").replace(/\s+/g, " ").trim().slice(0, 300);
+    const recordDescriptionSource = String(work.description || "A project record in the eli_lab digital archive.").replace(/\s+/g, " ").trim();
+    const recordDescription = recordDescriptionSource.length > 160
+      ? recordDescriptionSource.slice(0, 157).replace(/\s+\S*$/, "").trimEnd() + "…"
+      : recordDescriptionSource;
     const recordTitle = String(work.title || "Work record").trim();
     const recordUrl = "https://ilyaminineli.github.io/eli_lab-archive/pgs/record.html?id=" + encodeURIComponent(work.id);
     const setMeta = (selector, attribute, value) => {
@@ -70,6 +73,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (element) element.setAttribute(attribute, value);
     };
     document.title = recordTitle + " — eli_lab Archive";
+    setMeta('meta[name="robots"]', "content", "index,follow");
+    setMeta('meta[property="og:type"]', "content", "article");
     setMeta('meta[name="description"]', "content", recordDescription);
     setMeta('meta[property="og:title"]', "content", document.title);
     setMeta('meta[property="og:description"]', "content", recordDescription);
