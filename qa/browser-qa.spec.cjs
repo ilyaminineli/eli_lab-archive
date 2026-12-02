@@ -36,6 +36,26 @@ test.describe("Archive browser smoke checks", () => {
     await expect(page.locator("main")).toBeFocused();
   });
 
+  test("system readout is a responsive grid and populates its live totals", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto(BASE, { waitUntil: "domcontentloaded" });
+    await page.waitForTimeout(500);
+    const desktop = await page.locator(".system-readout-grid").evaluate((node) => ({
+      columns: getComputedStyle(node).gridTemplateColumns.split(" ").length,
+      total: document.querySelector("[data-status-total]")?.textContent.trim(),
+      public: document.querySelector("[data-status-public]")?.textContent.trim(),
+    }));
+    expect(desktop.columns).toBe(6);
+    expect(desktop.total).not.toBe("—");
+    expect(desktop.public).not.toBe("—");
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    const mobileColumns = await page.locator(".system-readout-grid").evaluate((node) =>
+      getComputedStyle(node).gridTemplateColumns.split(" ").length
+    );
+    expect(mobileColumns).toBe(2);
+  });
+
   test("mobile navigation opens and closes with its button", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(BASE, { waitUntil: "domcontentloaded" });
