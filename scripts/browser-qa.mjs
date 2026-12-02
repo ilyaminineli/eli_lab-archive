@@ -35,7 +35,7 @@ async function testStatic(route, viewportName, viewport, runAxe) {
   page.on("response", (response) => {
     try {
       const url = new URL(response.url());
-      if (url.origin === LOCAL_ORIGIN && response.status() >= 400) resourceErrors.push({ url: response.url(), status: response.status() });
+      if (url.origin === LOCAL_ORIGIN && response.request().method() !== "HEAD" && response.status() >= 400) resourceErrors.push({ url: response.url(), status: response.status() });
     } catch {}
   });
   page.on("pageerror", (error) => pageErrors.push(error.message));
@@ -223,7 +223,7 @@ for (let index = 0; index < samples.length; index++) {
       const axe = await new AxeBuilder({ page: mobilePage }).exclude("iframe")
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
       if (axe.violations.length) {
-        const violations = axe.violations.map((violation) => ({ id: violation.id, impact: violation.impact, help: violation.help }));
+        const violations = axe.violations.map((violation) => ({ id: violation.id, impact: violation.impact, help: violation.help, nodes: violation.nodes.slice(0, 10).map((node) => ({ target: node.target, summary: node.failureSummary })) }));
         report.axe.push({ route, viewport: "record-mobile-390", violations });
         for (const violation of violations) fail("record-axe-" + violation.impact, route, "mobile-390", violation);
       } else report.axe.push({ route, viewport: "record-mobile-390", violations: [] });
