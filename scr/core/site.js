@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+const initializeSite = () => {
   const isInternalPage = window.location.pathname.includes("/pgs/");
   const base = isInternalPage ? "../" : "";
 
@@ -157,4 +157,10 @@ document.addEventListener("DOMContentLoaded", () => {
     .catch(() => {
       setText("[data-status-state]", "OFFLINE");
     });
-});
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initializeSite, { once: true });
+} else {
+  initializeSite();
+}
