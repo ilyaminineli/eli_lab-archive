@@ -1,0 +1,55 @@
+name: Browser accessibility and visual QA
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main, seo-accessibility-qa]
+
+permissions:
+  contents: read
+
+jobs:
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install browser test dependencies
+        run: npm install --no-save --no-package-lock @playwright/test @axe-core/playwright
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Start static site
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/eli-lab-site.log 2>&1 &
+          echo $! > /tmp/eli-lab-site.pid
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:4173/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/eli-lab-site.log
+          exit 1
+
+      - name: Run desktop, tablet, mobile, accessibility and link checks
+        run: npx playwright test qa/browser-qa.spec.cjs --reporter=list
+
+      - name: Upload screenshots and accessibility findings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eli-lab-browser-qa
+          path: test-results/
+          if-no-files-found: warn
+          retention-days: 14
