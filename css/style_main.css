@@ -5039,3 +5039,45 @@ body::after {
     white-space: normal;
   }
 }
+
+
+/* Accessibility and long-form reading refinements */
+:focus-visible {
+  outline: 3px solid #d49a4e;
+  outline-offset: 3px;
+}
+.skip-link {
+  position: absolute;
+  z-index: 1000;
+  top: 0.5rem;
+  left: 0.5rem;
+  transform: translateY(-160%);
+  padding: 0.65rem 0.85rem;
+  color: #1c2221;
+  background: #f7f3e9;
+  border: 2px solid #b7462f;
+  font: 600 0.8rem/1.2 "DM Mono", monospace;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+:where(p, li, dd) {
+  text-wrap: pretty;
+}
+:where(.record-description, .page-lead, .terminal-lead, .dossier-detail p) {
+  max-width: 72ch;
+  line-height: 1.7;
+}
+:where(.record-panel, .terminal-note, .page-intro) {
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
