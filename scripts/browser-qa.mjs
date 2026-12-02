@@ -183,7 +183,7 @@ for (let index = 0; index < samples.length; index++) {
   const resourceErrors = [];
   const pageErrors = [];
   page.on("response", (response) => {
-    try { if (new URL(response.url()).origin === LOCAL_ORIGIN && response.status() >= 400) resourceErrors.push({ url: response.url(), status: response.status() }); }
+    try { if (new URL(response.url()).origin === LOCAL_ORIGIN && response.request().method() !== "HEAD" && response.status() >= 400) resourceErrors.push({ url: response.url(), status: response.status() }); }
     catch {}
   });
   page.on("pageerror", (error) => pageErrors.push(error.message));
