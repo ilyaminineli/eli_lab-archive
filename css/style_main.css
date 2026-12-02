@@ -5288,3 +5288,18 @@ a[href$="media.html"],
 .record-page .record-expansion > p {
   color: #26332f;
 }
+
+
+/* Final contrast corrections from the second Chromium/axe pass. */
+.video-controls .terminal-field {
+  color: #202c28;
+}
+.media-row-actions a {
+  color: #6d3427;
+}
+.network-connection-main small {
+  color: #26332f;
+}
+.record-hero-media--empty em {
+  color: #c2d1ca;
+}
