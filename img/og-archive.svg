@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1c2221"/>
+  <path d="M36 36H1164V594H36Z" fill="none" stroke="#aeb8b5" stroke-width="2"/>
+  <path d="M58 98H1142M58 532H1142" stroke="#687774" stroke-width="1"/>
+  <g fill="#aeb8b5" font-family="monospace">
+    <text x="72" y="78" font-size="20" letter-spacing="5">ELI_LAB / MULTIDISCIPLINARY ARCHIVE</text>
+    <text x="72" y="252" font-size="104" font-weight="bold" letter-spacing="-7" fill="#eee9dd">WORKS</text>
+    <text x="72" y="365" font-size="104" font-weight="bold" letter-spacing="-7" fill="#eee9dd">INDEX</text>
+    <text x="76" y="430" font-size="25" letter-spacing="2">VISUAL ART · SOUND · MOTION · SYSTEMS</text>
+    <text x="76" y="572" font-size="17" letter-spacing="3">PUBLIC INDEX / PROJECT RECORDS / 2026</text>
+    <text x="1085" y="572" font-size="17" text-anchor="end" fill="#d49a4e">SYSTEM 01</text>
+  </g>
+  <rect x="1050" y="126" width="52" height="52" fill="#b7462f"/>
+  <circle cx="1076" cy="152" r="9" fill="#eee9dd"/>
+</svg>
