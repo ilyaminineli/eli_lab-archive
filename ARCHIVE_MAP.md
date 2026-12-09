@@ -50,6 +50,7 @@
 ## Audits
 
 - [YouTube duplicates / variants](research/audit/duplicates.md)
+- [Verified artistic content inventory (2026-12-09)](research/audit/verified-artistic-content-inventory.md)
 - [Missing / ambiguous records](research/audit/gaps.md)
 - [Internal links](research/audit/links.md)
 - [Site UI / navigation / search](research/audit/site-ui.md)
