@@ -90,7 +90,7 @@ This file preserves the YouTube export as a discovery layer. Repeated teaser/sho
 - **Found Tape** — 2020 — [YouTube](https://www.youtube.com/watch?v=w5zqAkpGa_c)
 - **elias adams -- estetish tape (single)** — 2020 — [YouTube](https://www.youtube.com/watch?v=cKYk2ivIVfE)
 - **Доширачный вор 2** — 2020 — [YouTube](https://www.youtube.com/watch?v=zLqJ2I8nlPg)
-- **↹➑∑∷ᆰ⇝ tensh1** — 2020 — [YouTube](https://www.youtube.com/watch?v='-0PSfYzfCto)
+- **↹➑∑∷ᆰ⇝ tensh1** — 2020 — [YouTube](https://www.youtube.com/watch?v=-0PSfYzfCto)
 - **elias adams -- balance 2020** — 2020 — [YouTube](https://www.youtube.com/watch?v=WZVXwfq9-GM)
 - **elias adams -- receiver (2019)** — 2019 — [YouTube](https://www.youtube.com/watch?v=Z85lawGhz7c)
 - **nature (2019) — Experimental Video Art / Haiku Structure | Ilya Minin (Eli)** — 2019 — [YouTube](https://www.youtube.com/watch?v=zHZmUDA9Yao)
