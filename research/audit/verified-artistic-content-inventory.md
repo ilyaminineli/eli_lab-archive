@@ -240,7 +240,7 @@ The following table contains public archive records tagged as video or animation
 | 2020 | **estetish tape** | `estetish-tape` | audio, video | confirmed | Lab ADAMS MACHINE tape-oriented work tagged sampling, hauntology, tape mixing and minimalism. |
 | 2020 | **balance 2020** | `balance-2020` | audio, video | confirmed | ELIAS ADAMS work associated with BEZDNA and an ambient / drone / techno / noise palette. |
 | 2019 | **receiver** | `receiver-2019` | audio, video | confirmed | ELIAS ADAMS release / clip associated with Lab ADAMS MACHINE and the Patanormal project. |
-| 2019 | **REBIRTH** | `rebirth` | video, cgi, audio | confirmed | ELIAS ADAMS debut short film exploring cycles of transformation through abstract digital aesthetics. |
+| 2019 | **REBIRTH** | `rebirth` | video, audio | confirmed | ELIAS ADAMS debut short film exploring cycles of transformation through abstract digital aesthetics. |
 | 2019 | **arctic** | `arctic-2019` | audio, video | confirmed | ELIAS ADAMS music/video sequence inspired by new-age visual albums and videotapes. |
 | 2019 | **FRR** | `frr` | video, audio | confirmed | ELIAS ADAMS experimental audiovisual work. |
 | 2019 | **PTICESS** | `pticess` | video, audio | confirmed | ELIAS ADAMS experimental video work. |
