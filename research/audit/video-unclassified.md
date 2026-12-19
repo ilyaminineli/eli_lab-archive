@@ -77,7 +77,7 @@ The source CSV contains **126 rows**. Current canonical manifest contains **139 
 - Восстание Хлопка — yb2z2YfJYy8
 - elias adams -- estetish tape (single) — cKYk2ivIVfE
 - Доширачный вор 2 — zLqJ2I8nlPg
-- ↹➑∑∷ᆰ⇝ tensh1 — '-0PSfYzfCto
+- ↹➑∑∷ᆰ⇝ tensh1 — -0PSfYzfCto
 
 ### 2019
 
