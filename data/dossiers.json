@@ -2681,7 +2681,9 @@
       "publications": [],
       "technical_notes": [],
       "selected_images": [],
-      "archival_notes": [],
+      "archival_notes": [
+        "Creator correction (2026-12-19): REBIRTH contains no CG effects; the previous CGI classification is incorrect."
+      ],
       "questions_to_resolve": [],
       "media_slots": [
         "01-cover.*",
