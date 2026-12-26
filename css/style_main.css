@@ -5313,3 +5313,93 @@ a[href$="media.html"],
 }
 
 /* Archive integrity console — read-only diagnostic instrument */
+
+/* Archive integrity console — read-only diagnostic instrument */
+.integrity-console { padding-bottom: 4rem; }
+.integrity-overview {
+  margin-top: 1.5rem; padding: 1rem;
+  border: 1px solid rgba(28, 42, 37, 0.38);
+  background: rgba(239, 235, 222, 0.88);
+}
+.integrity-overview-head, .integrity-section-head {
+  display: flex; justify-content: space-between; align-items: end; gap: 1rem;
+}
+.integrity-overview-head {
+  color: #6d3427; font: 600 0.62rem/1.4 "DM Mono", monospace; letter-spacing: 0.1em;
+}
+.integrity-overview-head span:last-child { color: #435049; text-align: right; }
+.integrity-metrics {
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-top: 0.85rem; border-top: 1px solid rgba(28, 42, 37, 0.35);
+  border-left: 1px solid rgba(28, 42, 37, 0.25);
+}
+.integrity-metric {
+  display: grid; align-content: space-between; gap: 0.55rem;
+  min-width: 0; min-height: 7rem; padding: 0.75rem;
+  border-right: 1px solid rgba(28, 42, 37, 0.25);
+  border-bottom: 1px solid rgba(28, 42, 37, 0.25);
+}
+.integrity-metric span, .integrity-metric small, .integrity-method {
+  color: #435049; font: 500 0.58rem/1.45 "DM Mono", monospace;
+}
+.integrity-metric strong {
+  color: #1c2925; font: 500 clamp(1.45rem, 3vw, 2.1rem)/1 "DM Mono", monospace;
+}
+.integrity-method { margin: 0.8rem 0 0; }
+.integrity-queue { padding-top: 3rem; }
+.integrity-section-head h2, .integrity-notes h2 {
+  margin: 0.2rem 0 0; font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+.integrity-controls {
+  display: grid; grid-template-columns: minmax(220px, 1fr) minmax(200px, 0.45fr);
+  gap: 0.8rem; margin: 1.25rem 0; padding: 0.8rem;
+  background: rgba(22, 31, 30, 0.08);
+}
+.integrity-controls .terminal-field { color: #202c28; }
+.integrity-table-head, .integrity-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.55fr) minmax(180px, 1fr) minmax(240px, 2fr) minmax(130px, 0.65fr);
+  gap: 1rem; align-items: start;
+}
+.integrity-table-head {
+  padding: 0.6rem 0.8rem; color: #d9e0d9; background: #273530;
+  font: 500 0.55rem/1.3 "DM Mono", monospace; letter-spacing: 0.1em;
+}
+.integrity-row {
+  padding: 1rem 0.8rem; border-bottom: 1px solid rgba(28, 42, 37, 0.25);
+  background: rgba(239, 235, 222, 0.62);
+}
+.integrity-row--next { border-left: 3px solid #b7462f; }
+.integrity-row--check { border-left: 3px solid #b58b4d; }
+.integrity-class, .integrity-state, .integrity-record code {
+  color: #435049; font: 500 0.58rem/1.45 "DM Mono", monospace; overflow-wrap: anywhere;
+}
+.integrity-record { display: grid; gap: 0.35rem; min-width: 0; }
+.integrity-record strong { color: #1c2925; font-size: 0.9rem; line-height: 1.35; }
+.integrity-observation { margin: 0; color: #26332f; font-size: 0.82rem; line-height: 1.55; }
+.integrity-state { display: grid; gap: 0.55rem; justify-items: start; }
+.integrity-state a, .integrity-links a {
+  color: #713b2d; font: 600 0.58rem/1.4 "DM Mono", monospace; text-decoration: none;
+}
+.integrity-state a:hover, .integrity-links a:hover { text-decoration: underline; }
+.integrity-notes {
+  display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1.25rem 2rem; padding-top: 3rem;
+}
+.integrity-notes ul { margin: 0; padding-left: 1.2rem; color: #26332f; }
+.integrity-notes li { margin-bottom: 0.55rem; line-height: 1.55; }
+.integrity-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+@media (max-width: 900px) {
+  .integrity-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .integrity-table-head { display: none; }
+  .integrity-row { grid-template-columns: minmax(110px, 0.45fr) minmax(180px, 1fr); }
+  .integrity-observation { grid-column: 2; }
+  .integrity-state { grid-column: 2; display: flex; align-items: center; flex-wrap: wrap; }
+}
+@media (max-width: 560px) {
+  .integrity-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .integrity-controls { grid-template-columns: 1fr; }
+  .integrity-row { grid-template-columns: 1fr; gap: 0.55rem; }
+  .integrity-observation, .integrity-state { grid-column: 1; }
+  .integrity-notes { grid-template-columns: 1fr; }
+}
