@@ -23,6 +23,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       ["videos", "../data/video_context.json"],
       ["relations", "../data/video_relations.json"],
       ["assetCandidates", "../data/asset_candidates.json"],
+      ["siteStatus", "../data/site_status.json"],
     ];
     const loaded = await Promise.all(sources.map(async ([key, url]) => {
       const response = await fetch(url);
@@ -30,12 +31,12 @@ document.addEventListener("DOMContentLoaded", async () => {
       return [key, await response.json()];
     }));
     const data = Object.fromEntries(loaded);
-    const works = (data.works.works || []).filter((work) => work.visibility !== "private");
-    const workById = new Map(works.map((work) => [work.id, work]));
+    const allWorks = data.works.works || [];
+    const works = allWorks.filter((work) => work.visibility !== "private");
+    const workById = new Map(allWorks.map((work) => [work.id, work]));
     const mediaMap = data.media.works || {};
     const videoRows = data.videos.rows || [];
     const relationRows = data.relations.rows || [];
-    const relationById = new Map(relationRows.map((row) => [row.videoId, row]));
     const selectedCount = (entry) => Array.isArray(entry?.items) ? entry.items.length : 0;
     const selectedWorks = works.filter((work) => selectedCount(mediaMap[work.id]) > 0);
     const sourceOnly = videoRows.filter((row) => !row.canonicalWorkId);
@@ -46,6 +47,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     const candidateCount = Object.values(data.assetCandidates.works || {}).reduce(
       (sum, entries) => sum + (Array.isArray(entries) ? entries.length : 0), 0,
     );
+    const canonicalCount = videoRows.filter((row) => row.canonicalWorkId).length;
+    const statusJoinCount = Number(data.siteStatus.video_canonical_joins || 0);
+    const joinDelta = statusJoinCount - canonicalCount;
 
     const metrics = [
       ["CANONICAL WORKS", works.length, "records in public work manifest"],
@@ -54,6 +58,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       ["SELECTED MEDIA", selectedWorks.length, "works with display files registered"],
       ["ZERO-DURATION", zeroRows.length, "video rows requiring availability review"],
       ["ASSET CANDIDATES", candidateCount, "unconfirmed visual matches"],
+      ["JOIN COUNT Δ", Math.abs(joinDelta), joinDelta === 0 ? "status snapshot agrees" : "site status says " + statusJoinCount + "; video register says " + canonicalCount],
     ];
     metricsNode.innerHTML = metrics.map(([label, value, note]) =>
       '<article class="integrity-metric"><span>' + escapeHTML(label) + '</span><strong>' +
@@ -65,7 +70,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     updated.textContent = "SOURCE SNAPSHOT / " + timestamp;
     method.textContent = works.length + " public work records, " + videoRows.length +
       " video provenance rows and " + Object.keys(mediaMap).length +
-      " media-index entries checked. This is a manifest-level check; remote folder contents and playback are outside its scope.";
+      " media-index entries checked. The site-status snapshot reports " + statusJoinCount + " canonical joins versus " + canonicalCount + " in video_context.json. This is a manifest-level check; remote folder contents and playback are outside its scope.";
 
     const findings = [];
     sourceOnly.forEach((row) => findings.push({
