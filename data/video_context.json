@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-23",
+  "updated": "2026-12-26",
   "source": "Ilya-Minin-Eli.csv",
   "rowCount": 126,
   "nonemptyDescriptions": 116,
@@ -68,7 +68,9 @@
       "canonicalWorkId": "mountain-remembers",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Special Thanks:"]
+      "creditLines": [
+        "Special Thanks:"
+      ]
     },
     {
       "videoId": "gL7di-eXDmE",
@@ -83,7 +85,10 @@
       "canonicalWorkId": "ewp-project",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Soundtrack: sasha e b", "Narration: Marysia Izdebska"]
+      "creditLines": [
+        "Soundtrack: sasha e b",
+        "Narration: Marysia Izdebska"
+      ]
     },
     {
       "videoId": "X1lK-y6ms2o",
@@ -98,7 +103,9 @@
       "canonicalWorkId": "six-yokai",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Voice: ポス・ユージーン (友人 / Eugene)"]
+      "creditLines": [
+        "Voice: ポス・ユージーン (友人 / Eugene)"
+      ]
     },
     {
       "videoId": "DoYyGbaN1tE",
@@ -143,7 +150,9 @@
       "canonicalWorkId": "in-her-20s",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Vocals: 茜音イーライ (Akane Iirai)"]
+      "creditLines": [
+        "Vocals: 茜音イーライ (Akane Iirai)"
+      ]
     },
     {
       "videoId": "qMCYjbl0u7g",
@@ -376,7 +385,9 @@
       "canonicalWorkId": null,
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Special Thanks: Basil Ivanov"]
+      "creditLines": [
+        "Special Thanks: Basil Ivanov"
+      ]
     },
     {
       "videoId": "ShhZOuqWRbs",
@@ -484,7 +495,10 @@
       "canonicalWorkId": "kagome-kagome",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Voice: イーライ (Iirai)", "Voicebank Retuning: Eikton"]
+      "creditLines": [
+        "Voice: イーライ (Iirai)",
+        "Voicebank Retuning: Eikton"
+      ]
     },
     {
       "videoId": "Pent-Psrloo",
@@ -604,7 +618,10 @@
       "canonicalWorkId": "get-hit-below",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Music: geztålt", "SV Vocal Programming: DYNAKYRIS"]
+      "creditLines": [
+        "Music: geztålt",
+        "SV Vocal Programming: DYNAKYRIS"
+      ]
     },
     {
       "videoId": "eiIVpQq32Ss",
@@ -664,7 +681,10 @@
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Music: geztålt", "Thanks to:"]
+      "creditLines": [
+        "Music: geztålt",
+        "Thanks to:"
+      ]
     },
     {
       "videoId": "DAN_fcyEF2E",
@@ -709,7 +729,10 @@
       "canonicalWorkId": "get-hit-below",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Music: geztålt", "Thanks to:"]
+      "creditLines": [
+        "Music: geztålt",
+        "Thanks to:"
+      ]
     },
     {
       "videoId": "cK57_pyetCY",
@@ -723,7 +746,9 @@
       "availability": "available",
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
-      "links": ["https://www.youtube.com/watch?v=yrhaxUmj_3A"],
+      "links": [
+        "https://www.youtube.com/watch?v=yrhaxUmj_3A"
+      ],
       "creditLines": []
     },
     {
@@ -865,7 +890,9 @@
       "canonicalWorkId": "dymohod",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Lyrics:"]
+      "creditLines": [
+        "Lyrics:"
+      ]
     },
     {
       "videoId": "zEs_ET6rTkk",
@@ -880,7 +907,9 @@
       "canonicalWorkId": "mudak",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Lyrics:"]
+      "creditLines": [
+        "Lyrics:"
+      ]
     },
     {
       "videoId": "ypP4UKUWvpw",
@@ -895,7 +924,10 @@
       "canonicalWorkId": "serval-man",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Starring: Serval Sirius", "Editing: Eli"]
+      "creditLines": [
+        "Starring: Serval Sirius",
+        "Editing: Eli"
+      ]
     },
     {
       "videoId": "kUCLW8sF78U",
@@ -909,7 +941,9 @@
       "availability": "available",
       "canonicalWorkId": "showreel-2024",
       "candidateWorkId": null,
-      "links": ["https://eliasadams.github.io/eli_lab"],
+      "links": [
+        "https://eliasadams.github.io/eli_lab"
+      ],
       "creditLines": []
     },
     {
@@ -989,7 +1023,9 @@
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Lyrics:"]
+      "creditLines": [
+        "Lyrics:"
+      ]
     },
     {
       "videoId": "UuNT2WaKdqg",
@@ -1049,7 +1085,8 @@
       "canonicalWorkId": null,
       "candidateWorkId": null,
       "links": [],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: short abstract CGI meme; the phrase “When Fulfilled Wishes Disappoint Us” is spoken in the video. It is not a general essay or documentary."
     },
     {
       "videoId": "mGKYctn7TOo",
@@ -1064,7 +1101,9 @@
       "canonicalWorkId": "mudak",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Lyrics:"]
+      "creditLines": [
+        "Lyrics:"
+      ]
     },
     {
       "videoId": "qsCjrhffYjY",
@@ -1079,7 +1118,9 @@
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Lyrics:"]
+      "creditLines": [
+        "Lyrics:"
+      ]
     },
     {
       "videoId": "xpfjvoySHk8",
@@ -1169,7 +1210,10 @@
       "canonicalWorkId": "vegetables",
       "candidateWorkId": null,
       "links": [],
-      "creditLines": ["Video: Ilya Minin (Eli)", "Music: geztalt"]
+      "creditLines": [
+        "Video: Ilya Minin (Eli)",
+        "Music: geztalt"
+      ]
     },
     {
       "videoId": "zmMRJ03uvOI",
@@ -1183,7 +1227,9 @@
       "availability": "available",
       "canonicalWorkId": null,
       "candidateWorkId": "cakellink",
-      "links": ["https://vk.com/idminish"],
+      "links": [
+        "https://vk.com/idminish"
+      ],
       "creditLines": []
     },
     {
@@ -1198,7 +1244,9 @@
       "availability": "available",
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
-      "links": ["https://vk.com/eliasadams"],
+      "links": [
+        "https://vk.com/eliasadams"
+      ],
       "creditLines": []
     },
     {
@@ -1213,7 +1261,9 @@
       "availability": "available",
       "canonicalWorkId": "geztalt",
       "candidateWorkId": null,
-      "links": ["https://vk.com/eliasadams"],
+      "links": [
+        "https://vk.com/eliasadams"
+      ],
       "creditLines": []
     },
     {
@@ -1228,7 +1278,9 @@
       "availability": "available",
       "canonicalWorkId": null,
       "candidateWorkId": null,
-      "links": ["https://vk.com/eliasadams"],
+      "links": [
+        "https://vk.com/eliasadams"
+      ],
       "creditLines": []
     },
     {
@@ -1563,7 +1615,8 @@
       "canonicalWorkId": null,
       "candidateWorkId": "cotton-uprising",
       "links": [],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: humorous physical-comedy clip. The creator claps; then the creator's brother beats them. The title/description play on Хлопок (a clap) and the historical phrase Восстание Хлопка; the long historical description is intentional humorous misdirection, not a claim that the video documents the historical uprising. Do not apply historical fact-correction or documentary SEO edits."
     },
     {
       "videoId": "w5zqAkpGa_c",
@@ -1608,7 +1661,8 @@
       "canonicalWorkId": null,
       "candidateWorkId": "doshirachny-vor-2",
       "links": [],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: remake / iteration of The Doshirak Thief 1. First instalment video ID WAwkahwQRYg (Доширачный вор), published 2019-03-06 and currently unlisted. Preserve series continuity; replace unrelated product-history description only after preparing an exact proposal."
     },
     {
       "videoId": "-0PSfYzfCto",
@@ -1623,7 +1677,8 @@
       "canonicalWorkId": null,
       "candidateWorkId": "tensh1",
       "links": [],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: short musical demo / fragment of a track by ELI featuring the Muscarin synthesizer. “Countdown 9” is not an adequate content classification; retain the symbol-rich title unless separately approved."
     },
     {
       "videoId": "WZVXwfq9-GM",
@@ -1637,7 +1692,9 @@
       "availability": "available",
       "canonicalWorkId": "balance-2020",
       "candidateWorkId": null,
-      "links": ["https://vk.com/idminish"],
+      "links": [
+        "https://vk.com/idminish"
+      ],
       "creditLines": []
     },
     {
@@ -1697,7 +1754,9 @@
       "availability": "available",
       "canonicalWorkId": "arctic-2019",
       "candidateWorkId": null,
-      "links": ["https://vk.com/eliasadams"],
+      "links": [
+        "https://vk.com/eliasadams"
+      ],
       "creditLines": []
     },
     {
@@ -1761,7 +1820,8 @@
         "https://passport.yandex.ru/profile",
         "https://galactikka.com/106216"
       ],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: homage to Kraina Grzybów; original Polish title / series identity is Niesamowita Szkoła Pana Magnesa (Jak przygotować grzyby). Not an ordinary cooking tutorial."
     },
     {
       "videoId": "LKpVG9MCpA8",
@@ -1803,7 +1863,8 @@
         "https://passport.yandex.ru/profile",
         "https://galactikka.com/106216"
       ],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: unpublished ASMR Nuggets eating video; creator says it is no longer needed in the public collection. Removal from public visibility is pending an explicit choice of privacy action; do not delete or change visibility without confirmation."
     },
     {
       "videoId": "3oamvbU_wmE",
@@ -1824,7 +1885,8 @@
         "https://passport.yandex.ru/profile",
         "https://galactikka.com/106216"
       ],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: experimental audiovisual work consisting of a sequence of recorded eyes treated with different filters, accompanied by strange / experimental sound. Do not classify as creepypasta reaction or keyboard demonstration solely from existing tags."
     },
     {
       "videoId": "lq6aIPjuTcw",
@@ -1845,7 +1907,8 @@
         "https://passport.yandex.ru/profile",
         "https://galactikka.com/106216"
       ],
-      "creditLines": []
+      "creditLines": [],
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: music video for the creator's discontinued side musical project Magnetic Demon. Project identity is confirmed; no genre or production details inferred beyond that."
     },
     {
       "videoId": "GdSdsJz1VAc",
@@ -1925,7 +1988,9 @@
       "availability": "available",
       "canonicalWorkId": null,
       "candidateWorkId": "m3adows",
-      "links": ["https://vk.com/eliasadams"],
+      "links": [
+        "https://vk.com/eliasadams"
+      ],
       "creditLines": []
     },
     {
@@ -1969,7 +2034,9 @@
         "https://passport.yandex.ru/profile",
         "https://galactikka.com/106216"
       ],
-      "creditLines": ["Video: Idiopathic (with age-dependent debut) (Clip)"]
+      "creditLines": [
+        "Video: Idiopathic (with age-dependent debut) (Clip)"
+      ]
     },
     {
       "videoId": "25iX75ntROo",
