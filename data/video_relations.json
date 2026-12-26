@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-23",
+  "updated": "2026-12-26",
   "rows": [
     {
       "videoId": "LhG2-rGY2eY",
@@ -475,7 +475,9 @@
       "date": "2024-03-21T17:27:50Z",
       "title": "Иногда, наши cбывшиеся желания могут вызвать разочарование",
       "canonicalWorkId": null,
-      "match": null
+      "match": null,
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: short abstract CGI meme; the phrase “When Fulfilled Wishes Disappoint Us” is spoken in the video. It is not a general essay or documentary.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "mGKYctn7TOo",
@@ -713,7 +715,9 @@
       "date": "2020-04-25T13:45:05Z",
       "title": "Восстание Хлопка",
       "canonicalWorkId": null,
-      "match": "cotton-uprising"
+      "match": "cotton-uprising",
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: humorous physical-comedy clip. The creator claps; then the creator's brother beats them. The title/description play on Хлопок (a clap) and the historical phrase Восстание Хлопка; the long historical description is intentional humorous misdirection, not a claim that the video documents the historical uprising. Do not apply historical fact-correction or documentary SEO edits.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "w5zqAkpGa_c",
@@ -734,14 +738,22 @@
       "date": "2020-04-09T12:24:40Z",
       "title": "Доширачный вор 2",
       "canonicalWorkId": null,
-      "match": "doshirachny-vor-2"
+      "match": "doshirachny-vor-2",
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: remake / iteration of The Doshirak Thief 1. First instalment video ID WAwkahwQRYg (Доширачный вор), published 2019-03-06 and currently unlisted. Preserve series continuity; replace unrelated product-history description only after preparing an exact proposal.",
+      "provenanceStatus": "creator-confirmed",
+      "relatedVideoIds": [
+        "WAwkahwQRYg"
+      ],
+      "relationship": "remake-of"
     },
     {
       "videoId": "-0PSfYzfCto",
       "date": "2020-03-21T21:05:19Z",
       "title": "↹➑∑∷ᆰ⇝ tensh1",
       "canonicalWorkId": null,
-      "match": "tensh1"
+      "match": "tensh1",
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: short musical demo / fragment of a track by ELI featuring the Muscarin synthesizer. “Countdown 9” is not an adequate content classification; retain the symbol-rich title unless separately approved.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "WZVXwfq9-GM",
@@ -797,7 +809,9 @@
       "date": "2019-03-12T18:20:39Z",
       "title": "Jak przygotować grzyby",
       "canonicalWorkId": null,
-      "match": "jak-przygotowac-grzyby"
+      "match": "jak-przygotowac-grzyby",
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: homage to Kraina Grzybów; original Polish title / series identity is Niesamowita Szkoła Pana Magnesa (Jak przygotować grzyby). Not an ordinary cooking tutorial.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "LKpVG9MCpA8",
@@ -811,21 +825,28 @@
       "date": "2018-11-13T13:29:22Z",
       "title": "АСМР НАГГЕТСЫ",
       "canonicalWorkId": null,
-      "match": null
+      "match": null,
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: unpublished ASMR Nuggets eating video; creator says it is no longer needed in the public collection. Removal from public visibility is pending an explicit choice of privacy action; do not delete or change visibility without confirmation.",
+      "provenanceStatus": "creator-confirmed",
+      "publicCollectionDisposition": "remove-from-public-collection-requested; privacy action pending"
     },
     {
       "videoId": "3oamvbU_wmE",
       "date": "2018-09-29T22:42:20Z",
       "title": "EYES SEQUE HUFEURONEDHU EH VUHEJBRBVL 4234523534",
       "canonicalWorkId": null,
-      "match": null
+      "match": null,
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: experimental audiovisual work consisting of a sequence of recorded eyes treated with different filters, accompanied by strange / experimental sound. Do not classify as creepypasta reaction or keyboard demonstration solely from existing tags.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "lq6aIPjuTcw",
       "date": "2018-09-29T21:21:30Z",
       "title": "Magnetic Demon - cclhxn1",
       "canonicalWorkId": null,
-      "match": "magnetic-demon"
+      "match": "magnetic-demon",
+      "creatorConfirmedContext": "CREATOR-CONFIRMED: music video for the creator's discontinued side musical project Magnetic Demon. Project identity is confirmed; no genre or production details inferred beyond that.",
+      "provenanceStatus": "creator-confirmed"
     },
     {
       "videoId": "GdSdsJz1VAc",
