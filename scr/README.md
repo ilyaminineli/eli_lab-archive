@@ -11,7 +11,8 @@
 - `catalog/record.js` — canonical work record page.
 - `catalog/network.js` — grouped project relationship map.
 - `catalog/collaborations.js` — people / collaborator index.
-- `catalog/search.js` — unified public archive search.
+- `catalog/search.js` — unified public archive search
+- `catalog/integrity.js` — read-only cross-checks for work, video and media manifests.
 
 ## Compatibility
 
