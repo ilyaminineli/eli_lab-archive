@@ -54,6 +54,7 @@
 - [Missing / ambiguous records](research/audit/gaps.md)
 - [Internal links](research/audit/links.md)
 - [Site UI / navigation / search](research/audit/site-ui.md)
+- [Archive integrity console and register reconciliation](research/audit/2026-12-26-integrity-console.md)
 
 ## Strong relationship clusters
 
