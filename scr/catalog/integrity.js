@@ -90,11 +90,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       detail: "Canonical work ID " + row.canonicalWorkId + " is not present in the public work manifest.",
       url: row.url, priority: "CHECK",
     }));
-    mediaRows.forEach((work) => findings.push({
-      type: "missing-media", label: "NO DISPLAY MEDIA", title: work.title, id: work.id,
-      detail: "No selected display file is registered for this work in data/media.json. This does not prove source files are absent.",
-      url: "record.html?id=" + encodeURIComponent(work.id), priority: "RECOVERY",
-    }));
 
     // DVAR is elevated because the creator has identified it as the next source-media review.
     const dvar = findings.find((item) => item.id === "LKpVG9MCpA8");
@@ -111,13 +106,19 @@ document.addEventListener("DOMContentLoaded", async () => {
     const render = () => {
       const query = (search?.value || "").trim().toLowerCase();
       const type = filter?.value || "all";
-      const visible = findings.filter((item) => {
+      const mediaFindings = mediaRows.map((work) => ({
+        type: "missing-media", label: "NO DISPLAY MEDIA", title: work.title, id: work.id,
+        detail: "No selected display file is registered for this work in data/media.json. This does not prove source files are absent.",
+        url: "record.html?id=" + encodeURIComponent(work.id), priority: "RECOVERY",
+      }));
+      const sourceFindings = type === "missing-media" ? mediaFindings : findings;
+      const visible = sourceFindings.filter((item) => {
         const matchesType = type === "all" || item.type === type;
         const matchesQuery = !query || [item.title, item.id, item.detail, item.label].join(" ").toLowerCase().includes(query);
         return matchesType && matchesQuery;
       });
       count.textContent = String(visible.length).padStart(3, "0") + " / " +
-        String(findings.length).padStart(3, "0") + " FINDINGS";
+        String(sourceFindings.length).padStart(3, "0") + " FINDINGS";
       list.innerHTML = visible.map((item) =>
         '<article class="integrity-row integrity-row--' + escapeHTML(item.priority.toLowerCase()) + '">' +
           '<div class="integrity-class">' + escapeHTML(item.label) + '</div>' +
