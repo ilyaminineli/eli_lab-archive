@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const dvar = findings.find((item) => item.id === "LKpVG9MCpA8");
     if (dvar) {
       dvar.priority = "NEXT";
-      dvar.detail = "N19 priority: inspect the original drawing video / representative stills before writing a factual synopsis. The archive has no canonical join or selected display media for this source row.";
+      dvar.detail = "N19 priority: inspect the original drawing video / representative stills before writing a factual synopsis. The archive has no canonical join for this source row; no selected display files are registered anywhere in data/media.json yet.";
     }
 
     const params = new URLSearchParams(location.search);
