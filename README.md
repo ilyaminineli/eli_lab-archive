@@ -21,6 +21,7 @@ Personal digital archive for multidisciplinary work by eli_lab.
 - `pgs/entity.html` — canonical people / group / place detail record
 - `pgs/credits.html` — source-derived credits and naming index
 - `pgs/media.html` — media recovery / folder staging index
+- `pgs/integrity.html` — read-only archive integrity console
 - `pgs/sources.html` — searchable provenance/source register
 - `pgs/documentation.html` — documentation, exhibition and field records
 - `pgs/collaborations.html` — people / collaborator index
@@ -51,7 +52,7 @@ Personal digital archive for multidisciplinary work by eli_lab.
 - `scr/script_main.js` — compatibility loader for shared site core
 - `scr/README.md` — modular JavaScript map
 - `scr/core/` — shared site behavior and live system status
-- `scr/catalog/` — work/video/medium/network/people/search record renderers
+- `scr/catalog/` — work/video/medium/network/people/search/integrity record renderers
 
 ## Design direction
 
