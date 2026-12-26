@@ -37,19 +37,22 @@ document.addEventListener("DOMContentLoaded", async () => {
     const mediaMap = data.media.works || {};
     const videoRows = data.videos.rows || [];
     const relationRows = data.relations.rows || [];
+    const relationById = new Map(relationRows.map((row) => [row.videoId, row]));
     const selectedCount = (entry) => Array.isArray(entry?.items) ? entry.items.length : 0;
     const selectedWorks = works.filter((work) => selectedCount(mediaMap[work.id]) > 0);
-    const sourceOnly = videoRows.filter((row) => !row.canonicalWorkId);
+    const sourceOnly = videoRows.filter((row) => !relationById.get(row.videoId)?.canonicalWorkId);
     const legacyRows = videoRows.filter((row) => legacyPattern.test(row.description || ""));
     const zeroRows = videoRows.filter((row) => zeroDuration(row.duration));
-    const invalidRows = videoRows.filter((row) => row.canonicalWorkId && !workById.has(row.canonicalWorkId));
+    const invalidRows = relationRows.filter((row) => row.canonicalWorkId && !workById.has(row.canonicalWorkId));
+    const joinMismatches = videoRows.filter((row) =>
+      (row.canonicalWorkId || null) !== (relationById.get(row.videoId)?.canonicalWorkId || null),
+    );
     const mediaRows = works.filter((work) => selectedCount(mediaMap[work.id]) === 0);
     const candidateCount = Object.values(data.assetCandidates.works || {}).reduce(
       (sum, entries) => sum + (Array.isArray(entries) ? entries.length : 0), 0,
     );
-    const canonicalCount = videoRows.filter((row) => row.canonicalWorkId).length;
+    const canonicalCount = relationRows.filter((row) => row.canonicalWorkId).length;
     const statusJoinCount = Number(data.siteStatus.video_canonical_joins || 0);
-    const joinDelta = statusJoinCount - canonicalCount;
 
     const metrics = [
       ["CANONICAL WORKS", works.length, "records in public work manifest"],
@@ -58,7 +61,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       ["SELECTED MEDIA", selectedWorks.length, "works with display files registered"],
       ["ZERO-DURATION", zeroRows.length, "video rows requiring availability review"],
       ["ASSET CANDIDATES", candidateCount, "unconfirmed visual matches"],
-      ["JOIN COUNT Δ", Math.abs(joinDelta), joinDelta === 0 ? "status snapshot agrees" : "site status says " + statusJoinCount + "; video register says " + canonicalCount],
+      ["JOIN MISMATCH", joinMismatches.length, "video_context.json vs video_relations.json"],
     ];
     metricsNode.innerHTML = metrics.map(([label, value, note]) =>
       '<article class="integrity-metric"><span>' + escapeHTML(label) + '</span><strong>' +
@@ -70,7 +73,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     updated.textContent = "SOURCE SNAPSHOT / " + timestamp;
     method.textContent = works.length + " public work records, " + videoRows.length +
       " video provenance rows and " + Object.keys(mediaMap).length +
-      " media-index entries checked. The site-status snapshot reports " + statusJoinCount + " canonical joins versus " + canonicalCount + " in video_context.json. This is a manifest-level check; remote folder contents and playback are outside its scope.";
+      " media-index entries checked. video_relations.json contains " + canonicalCount + " canonical joins and site_status.json reports " + statusJoinCount + ". The context/relations disagreement count is " + joinMismatches.length + ". This is a manifest-level check; remote folder contents and playback are outside its scope.";
 
     const findings = [];
     sourceOnly.forEach((row) => findings.push({
@@ -81,8 +84,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       url: row.url, priority: "REVIEW",
     }));
     legacyRows.forEach((row) => findings.push({
-      type: "legacy", label: "LEGACY COPY", title: row.title, id: row.videoId,
-      detail: "Description contains legacy contact / support boilerplate. Review against the actual work; do not strip automatically.",
+      type: "legacy", label: "LEGACY COPY SIGNAL", title: row.title, id: row.videoId,
+      detail: "Description matches a known historical contact / support phrase in the archive export. This is a heuristic signal; compare with current YouTube metadata before editing.",
       url: row.url, priority: "REVIEW",
     }));
     zeroRows.forEach((row) => findings.push({
@@ -92,9 +95,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     }));
     invalidRows.forEach((row) => findings.push({
       type: "invalid-link", label: "INVALID JOIN", title: row.title, id: row.videoId,
-      detail: "Canonical work ID " + row.canonicalWorkId + " is not present in the public work manifest.",
-      url: row.url, priority: "CHECK",
+      detail: "Canonical work ID " + row.canonicalWorkId + " is not present in the work manifest.",
+      url: "https://www.youtube.com/watch?v=" + encodeURIComponent(row.videoId), priority: "CHECK",
     }));
+    joinMismatches.forEach((row) => {
+      const relation = relationById.get(row.videoId) || {};
+      findings.push({
+        type: "join-mismatch", label: "JOIN DISAGREEMENT", title: row.title, id: row.videoId,
+        detail: "video_context.json: " + (row.canonicalWorkId || "no canonical ID") + "; video_relations.json: " + (relation.canonicalWorkId || "no canonical ID") + ". Review provenance before changing either register.",
+        url: row.url, priority: "CHECK",
+      });
+    });
 
     // DVAR is elevated because the creator has identified it as the next source-media review.
     const dvar = findings.find((item) => item.id === "LKpVG9MCpA8");
